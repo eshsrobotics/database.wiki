@@ -10,6 +10,6 @@ This is the place to go to for all documentation related to the El Segundo High 
 - Titles for FRC & VEX articles should be prefixed with the corresponding competition name follow by a pipe character (`|`). i.e. An article about the programming environment for FRC. - `FRC | Programming Environment`
 - Only write articles in either Markdown or Mediawiki format.
 
-## Getting Started
+### Markup reference
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [Media Wiki reference](https://en.wikipedia.org/wiki/Help:Wiki_markup)
