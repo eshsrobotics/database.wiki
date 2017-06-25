@@ -1,8 +1,7 @@
 ### Hardware/Software
  - Computer
- - Eclipse
  - Git
- - WPILib
+ - Robot-C
 
 ### Installation
 
