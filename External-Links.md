@@ -3,8 +3,13 @@
 - [Team Website](http://eshspotatoes.com) - Current.
 - [Team Website](http://eshsrobotics.wpengine.com/) - Coming Soon.
 
+### FRC
+- [Official Site](https://www.firstinspires.org/)
+- [Chief Delphi](https://www.chiefdelphi.com/forums/portal.php) - Unnofficial FRC community forum
+- [Andy Mark](http://www.andymark.com/default.asp) - Official FRC parts supplier
+
 ### Marketing
-- [Branding Guideline](https://github.com/eshsrobotics/branding) - Repo with logo files & guidelines on how to properly use the P.O.T.A.T.O.E.S. brand.
+- [Branding Guideline](https://github.com/eshsrobotics/database/tree/master/branding) - Logo files & guidelines on how to properly use the P.O.T.A.T.O.E.S. brand.
 - [Canva](https://www.canva.com/) - Free Design tool for creating posters, flyers, banners, etc.
 - [HubSpot](https://hubspot.com) - CRM for tracking leads and sponsors.
 
