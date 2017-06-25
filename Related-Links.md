@@ -1,3 +1,5 @@
+### General
+- [Slack](https://eshs-robotics.slack.com)
 
 ### Marketing
 - [Branding Guideline](https://github.com/eshsrobotics/branding) - Repo with logo files & guidelines on how to properly use the P.O.T.A.T.O.E.S. brand.
