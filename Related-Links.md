@@ -1,5 +1,7 @@
 ### General
-- [Slack](https://eshs-robotics.slack.com)
+- [Slack](https://eshs-robotics.slack.com) - The P.O.T.A.T.O.E.S. official communication channel.
+- [Team Website](http://eshspotatoes.com) - Current.
+- [Team Website](http://eshsrobotics.wpengine.com/) - Coming Soon.
 
 ### Marketing
 - [Branding Guideline](https://github.com/eshsrobotics/branding) - Repo with logo files & guidelines on how to properly use the P.O.T.A.T.O.E.S. brand.
