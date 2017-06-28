@@ -1,12 +1,13 @@
 # P.O.T.A.T.O.E.S. Branding Guideline
 
-When referring to the P.O.T.A.T.O.E.S. by their team name in written form, all the letters must be upper-case and seperated by periods to maintain the brands integrity. By doing so it makes it clear that the team name is also an accronym.
+When referring to the P.O.T.A.T.O.E.S. by their team name in written form, all the letters must be upper-case and separated by periods to maintain the brand's integrity. By doing so it makes it clear that the team name is also an acronym.
 
 ## Motto 
 
 P.O.T.A.T.O.E.S. - People Of Tomorrow Applying Their Outstanding Engineering Skills.
 
 ## Logo
+
 All Logo variations are available in both black and white within the [logo folder](https://github.com/eshsrobotics/database/tree/master/branding/logo). 
 
 The appropriate ways of displaying the logo are the following:
