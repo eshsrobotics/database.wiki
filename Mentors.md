@@ -1,4 +1,4 @@
-## Everything you need to know about being a Mentor for the ESHS POTATOES
+## Everything you need to know about being a Mentor for the ESHS P.O.T.A.T.O.E.S.
 
 ### You don't need to have a STEM background to be a mentor!
 
