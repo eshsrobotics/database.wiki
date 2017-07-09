@@ -4,7 +4,7 @@
 
 ### Positives
 #### Experience
-Your child will be able to experience STEM concepts that were never reached in Middle School. Within the Robotics Club, there is a variety of sub-clubs, which include VRC, FRC, CyberPatriots, the Drone Club, and many other clubs.
+Your child will be able to experience STEM concepts that were never available in Middle School. Within the Robotics Club, there is a variety of sub-clubs, which include VRC, FRC, CyberPatriots, the Drone Club, and many other clubs.
 
 ### Negatives
 #### 50 dollar entrance fee
