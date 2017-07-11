@@ -16,7 +16,7 @@ VEX IQ Bumper Switch | VEX IQ Ultrasonic Sensor | VEX IQ LED Light | VEX IQ Moto
 ![VEX IQ Bumper Switch](http://www.robotshop.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/v/e/vex-iq-bumper-switch.jpg) | ![VEX IQ Ultrasonic Sensor](http://www.robotshop.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/v/e/vex-iq-ultrasonic-distance-sensor_1.jpg) | ![VEX IQ LED Light](http://www.robotmesh.com/media/catalog/product/cache/1/image/1280x/040ec09b1e35df139433887a97daa66f/2/2/228-3010-000---color-led-render-green.png) | ![VEX IQ Motor](http://www.robotshop.com/media/files/images/vex-iq-smart-motor-large.jpg) | ![VEX IQ Robot](http://www.stemfinity.com/image/catalog/HEXBUG/VEX-Robotics/HEXBUG-VEX-IQ-Robotics-Construction-Kit.jpg)
 
 #### VEX EDR
-VEX EDR is mainly targeted to Middle School and High School Students. Robots in VEX EDR are composed of metal beams, each of which are connected together through the use structural support, which includes but is not limited to screws, bolts, nuts, nyloc nuts, gussets, and beams. The metal beams and parts, similar to VEX IQ ABS Bricks, are manufactured for the sole purpose of the competition. The gamut of usefulness of VEX EDR parts substantially surpasses those of VEX IQ Parts partly because VEX EDR parts can be harnessed more effectively by High Middle School Students (7-8) and High School Students rather than Elementary School Students and Low Middle School Students (6). Moving parts and sensors of VEX EDR are more realistic to industry than mechanisms of a similar function on VEX IQ; however, the continuity of VEX EDR parts compromises its real-world form. The photographs below shows the similar look and feel of the parts. The shades of red, green, grey, and light black are easily identifiable to the VEX EDR competition, distinctly different in shape and color to the VEX IQ and VEX Pro parts. El Segundo High School currently participates in the use of VEX EDR parts; however, El Segundo Middle School does not.
+VEX EDR is mainly targeted to Middle School and High School Students. Robots in VEX EDR are composed of metal beams, each of which are connected together through the use structural support, which includes but is not limited to screws, bolts, nuts, nyloc nuts, gussets, and beams. The metal beams and parts, similar to VEX IQ ABS Bricks, are manufactured for the sole purpose of the competition. The gamut of usefulness of VEX EDR parts substantially surpasses those of VEX IQ Parts partly because VEX EDR parts can be harnessed more effectively by High Middle School Students (7-8) and High School Students rather than Elementary School Students and Low Middle School Students (6). Dynamic mechanical parts and sensors of VEX EDR are more realistic to industry than mechanisms of a similar function on VEX IQ; however, the continuity of VEX EDR parts compromises its real-world form. The photographs below shows the similar look and feel of the parts. The shades of red, green, grey, and light black are easily identifiable to the VEX EDR competition, distinctly different in shape and color to the VEX IQ and VEX Pro parts. El Segundo High School currently participates in the use of VEX EDR parts; however, El Segundo Middle School does not.
 
 VEX EDR Bumper Switch | VEX EDR Ultrasonic Sensor | VEX EDR LED Light | VEX EDR Motor (393) | VEX EDR Robot
 --- | --- | --- | --- | ---
@@ -24,7 +24,7 @@ VEX EDR Bumper Switch | VEX EDR Ultrasonic Sensor | VEX EDR LED Light | VEX EDR 
 
 
 #### VEX PRO
-VEX PRO is designed for High School Students and higher education. Similar to VEX, the frame is composed of metal; however, the metal is stronger and more durable. The various static and dynamic VEX PRO parts are the most similar to equipment used in contemporary STEM fields, compared with VEX EDR and VEX IQ. Photographs of VEX PRO Equipment can be seen below this paragraph. The parts do not exactly match up with VEX EDR and VEX Pro parts, but there are some similarities in the functioning of the presented parts. El Segundo High School does not participate in the VEX PRO competition; however, the school does participate in the First Robotics Competition (FRC), which has structural support systems and advanced movement capabilities most similar to VEX PRO.
+VEX PRO is designed for High School Students and higher education. Similar to VEX, the frame is composed of metal; however, the metal is stronger and more durable. The various static and dynamic VEX PRO parts are the most similar to equipment used in contemporary STEM fields, compared with VEX EDR and VEX IQ. Photographs of VEX PRO Equipment can be seen below this paragraph. The parts do not exactly match up with VEX EDR and VEX Pro parts, but there are some similarities in the functioning of the presented parts. El Segundo High School does not participate in the VEX PRO competition; however, the school does participate in the [First Robotics Competition (FRC)](https://github.com/eshsrobotics/database/wiki/FRC), which has structural support systems and advanced movement capabilities most similar to VEX PRO.
 
 VEX PRO Motor (Sim) | VEX PRO DC Motor | VEX Wheel, Gear, and Motor (3D Render) | VEX PRO Robot
 --- | --- | --- | ---
@@ -36,3 +36,32 @@ In the three various competitions, students learn how to use life-long skills th
 * Teamwork
 * Leadership
 * Communication
+
+### VEX EDR Parts
+#### Structure
+* Beams
+* Gussets
+* Attachments
+
+#### Motion
+* Wheels
+* Motors
+* Servos
+* Gears
+* Sprockets and Chain
+* Tank Tread
+* Shafts
+
+#### Sensors
+* Light Sensor
+* Line Sensor
+* Bump Switch
+* Limit Switch
+* Ultrasonic Sensor
+* Potentiometer
+
+#### Electronics
+* Flashlight
+* Battery
+* Motor Controllers
+* LED
