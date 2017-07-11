@@ -1,5 +1,29 @@
 ## Getting Started
+FRC is a robotics competition that is hosted by the company FIRST. FIRST, also known as "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions (besides FIRST), each of which is targeted to a different age group.
 
-### What is FIRST & FRC?
+Below shows the robotics competitions FIRST hosts.
+![FRC](https://lh5.googleusercontent.com/5ThM895vnjqWqzOgepCQILOgn6rBAu325TdpBZPa9OcrBbNVDJgRTDA8VYJkZOakgauN1esYRremO2o=w1280-h715)
 
+The El Segundo High School Robotics Team currently participates in FRC, also known as the FIRST Robotics Competition.
 
+### What is FRC?
+FRC, or FIRST Robotics Competition is a robotics competition targeted to students from grade nine to grade twelve. Annually, a new challenge is released. Thousands of teams from around the globe compete to build the best robot that satisfy the constraints given and perform the best on the field. The last three game manuals can be viewed below.
+
+[2017 Game Manual "Steamworks"](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
+
+[2016 Game Manual "Stronghold"](https://firstfrc.blob.core.windows.net/frc2016manuals/GameManual/FRC-2016-game-manual.pdf)
+
+[2015 Game Manual "Recycling Rush"](https://www.firstinspires.org/sites/default/files/uploads/resource_library/frc/game-and-season-info/archive/2015/GameManual20150407.pdf)
+
+Among these annual competitions there are many similarities which can be noted for improved comprehension of the competition.
+* Each game is composed of two alliances, red and blue. Each alliance contains three groups of students; each group of students is usually from a separate school. The alliance of three teams must [coordinate their activities](https://www.youtube.com/watch?v=LmczU17yiGo) to increase the number of points obtained.
+* The drive mechanisms on robots for different competitions are virtually the same
+* The field is usually around 27 ft. by 54 ft
+* Every year, the robot must have vision code to analyze inputs from the camera and decide what to do
+
+### Size Comparison
+Robot 1 | Robot 2 | Robot 3
+--- | --- | ---
+![size1](http://www.3dprinterworld.com/sites/speh/files/images/frc/frc_1.jpg) | ![size2](http://www.pittpiratesrobotics.com/wp-content/uploads/2012/04/tn_Fluffy-2008.jpg) | ![size3](http://2009.discobots.org/images/boxes/robots.jpg)
+
+## Concepts
