@@ -15,6 +15,8 @@ The analyzation of one's own program is vital for any programer to learn and mas
 #### Git
 
 #### Robot-C
+Robot-C is the programming language that empowers users to instruct their robot to perform actions. The photograph below is a brief preview of the application. More about Robot-C is available via the slideshow presentation on the cloud library server, also known as "Google Drive".
+![RobotC](https://lh4.googleusercontent.com/sPWI5HLnlxWsOFZUCTOvlXCP0ZDY9JlPOjSTrhLbjp900WGBb_Jo5zhJgvvhtXd1jZBlzuMTpRhvILw=w1250-h715)
 
 ### Installation
 
