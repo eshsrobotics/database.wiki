@@ -1,7 +1,6 @@
 ## Everything you need to know as a proud parent of a P.O.T.A.T.O.
 
-## Reasons why being a club member of the El Segundo High School Robotics Club is amazing
-
+## Reasons why any student should be a member of the El Segundo High School Robotics Club
 ### Experience
 Your child will be able to experience STEM opportunities that were never available at the Middle School. These opportunities range from learning how to network a computer system, designing a robot the size of a coffee table, or making miniature robots within a small group of people. There are so many activities to join within the Robotics club; having this experience is important for any student. The variety of activities to choose from is due to the "sub-clubs" or groups within the Robotics Club.
 
@@ -19,7 +18,7 @@ CyberPatriots has been a part of the El Segundo Robotics Club for a substantial 
 The Drone Club is a new and valuable addition to the El Segundo Robotics Club. Headed by Luke Calimlim, the Drone Club offers valuable experience concerning drones and other remotely piloted vehicles.
 
 #### Officer Positions
-Students who demonstrate their high-effort in the Robotics Club may be given officer positions. Although such positions are not guaranteed, students who obtain an officer position will be able to witness the experience of guiding a team through various challenges, internal and external while simultaneously pushing their team to reach for a common goal.
+Students who demonstrate their high-effort in the Robotics Club may be given officer positions. Although such positions are not guaranteed, students who obtain an officer position will be able to witness the experience of guiding a team through various challenges, internal and external, while simultaneously pushing their team to reach for a common goal.
 
 ## Valuable Student Members, Mentors, and Instructors
 The El Segundo Robotics Club is filled with dedicated members. These dedicated members span across all groups of the Robotics club, constructing an environment of "I can't wait to build some robots!"
@@ -27,5 +26,7 @@ The El Segundo Robotics Club is filled with dedicated members. These dedicated m
 ### Teachers
 
 ## How do I get in?
-### 50 dollar entrance fee
+### 50 dollar entrance
 The El Segundo Robotics Club mandates that every student must contribute a 50 dollar entrance fee. The authentication of the 50 dollar fee will allow the Robotics Club to maintain their environment of learning and knowledge base, contributing to your child's STEM experience. In addition, the club fee will increase the efficiency of students participating in the club by providing vital funds for the purchase of safety mechanisms, machines, and other equipment.
+### Parent Signature Sheet
+Parents must sign a sheet, documenting that he or she allows his or her child to participate in the El Segundo Robotics Club. The signature form, along with the 50 dollar entrance fee are submitted together to the Robotics Club.
