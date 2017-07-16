@@ -10,6 +10,7 @@ VRC, also known as the VEX Robotics Competition, is an international company tha
 
 #### VEX IQ
 VEX IQ is targeted to Elementary and early Middle School Students. Robots in VEX IQ are composed of acrylonitrile butadiene styrene (ABS) bricks, also known as "Legos"; they have a higher sophistication and interconnectedness than normal "Lego" bricks. Programs are written through the use of a simplified version of RobotC. Neither El Segundo Elementary School nor El Segundo Middle School participates in the VEX IQ competition.
+
 VEX IQ Bumper Switch | VEX IQ Ultrasonic Sensor | VEX IQ LED Light | VEX IQ Motor | VEX IQ Robot
 --- | --- | --- | --- | ---
 ![VEX IQ Bumper Switch](http://www.robotshop.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/v/e/vex-iq-bumper-switch.jpg) | ![VEX IQ Ultrasonic Sensor](http://www.robotshop.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/v/e/vex-iq-ultrasonic-distance-sensor_1.jpg) | ![VEX IQ LED Light](http://www.robotmesh.com/media/catalog/product/cache/1/image/1280x/040ec09b1e35df139433887a97daa66f/2/2/228-3010-000---color-led-render-green.png) | ![VEX IQ Motor](http://www.robotshop.com/media/files/images/vex-iq-smart-motor-large.jpg) | ![VEX IQ Robot](http://www.stemfinity.com/image/catalog/HEXBUG/VEX-Robotics/HEXBUG-VEX-IQ-Robotics-Construction-Kit.jpg)
