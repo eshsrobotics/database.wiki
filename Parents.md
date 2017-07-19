@@ -20,10 +20,10 @@ The Drone Club is a new and valuable addition to the El Segundo Robotics Club. H
 #### Officer Positions
 Students who demonstrate their high-effort in the Robotics Club may be given officer positions. Although such positions are not guaranteed, students who obtain an officer position will be able to witness the experience of guiding a team through various challenges, internal and external, while simultaneously pushing their team to reach for a common goal.
 
-## Valuable Student Members, Mentors, and Instructors
+## Valuable Student Members and Amazing Mentors
 The El Segundo Robotics Club is filled with dedicated members. These dedicated members span across all groups of the Robotics club, constructing an environment of "I can't wait to build some robots!"
 ### Mentors
-### Teachers
+Valuable mentors help students interpret STEM knowledge that is important nationwide across the private and public sector of education, business, and government. The insights they give and the advice they share are crucial in the fast-developing world of technology, artificial intelligence, and computer architecture.
 
 ## How do I get in?
 ### 50 dollar entrance
