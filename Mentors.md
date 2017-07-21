@@ -24,12 +24,10 @@ To ensure the safety of our students the El Segundo Unified School District has 
 Set up a meeting with [Shantai Turner](mailto:sturner@esusd.k12.ca.us) from the District to initiate the approval process. She will provide you with the paperwork that needs to be signed and will answer any questions that you may have about the process. She will also provide you with the form you need to provide to the finger printing service. 
 
 #### TB test
-Cost for the TB test may vary, but it may be covered by your insurance. You may take the TB test with your own personal physician or at any walk in clinic, such as a CVS minute clinic which administers the test for $30. The TB test is a 2 step process, typically the [TB Skin Test](http://www.webmd.com/a-to-z-guides/tuberculin-skin-tests#1) is administered one day and then you must go back within 48-72 hours to get screened for the results. If the skin test is inconclusive you may have to take a chest X-ray to get cleared. A copy of the results should be sent back to Shantai Turner in order to get cleared.
+Cost for the TB test may vary, but it may be covered by your insurance. You may take the TB test with your own personal physician or at any walk in clinic, such as a CVS minute clinic which administers the test for $30. The TB test is a 2 step process, typically the [TB Skin Test](http://www.webmd.com/a-to-z-guides/tuberculin-skin-tests#1) is administered one day and then you must go back within 48-72 hours to get screened for the results. If the skin test is inconclusive you may have to take a chest X-ray to get cleared. Send a copy of the results back to Shantai Turner.
 
 #### Fingerprinting
-*Is this needed?*  
+Live Scan Fingerprinting services are available at the [El Segundo Police Department](https://goo.gl/maps/Uh13Je4yBn92) for $30(cash only) and the [UPS Store on Main St](https://goo.gl/maps/icHHUeNuiCF2) for $20. You must supply them with the form given to you by Mrs. Turner so that the results can be sent back to the district. 
 
 #### Online training
-*Where do you go?*  
-*How many training videos are there?*  
-*How long do the videos take to watch?*  
+All district approved mentors must go through on [online training course](https://www.in2vate.com/ascip/index.cfm) to get cleared. The training course is a few hours long but you can complete it over time and pick up where you last left off.
