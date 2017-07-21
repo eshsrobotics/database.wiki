@@ -18,18 +18,13 @@ In order to keep the robotics lab open after school hours, it needs to be under 
 
 ### District Approval Process
 
-The School District has a standardized process which all mentors who visit the ESHS campus must undergo.  As of the 2016-2017 school year, the school employee responsible for working with the mentors on these requirements was [Shantai Turner-Dees](mailto:sturner@esusd.k12.ca.us).
+To ensure the safety of our students the El Segundo Unified School District has a standardized process which all mentors must undergo in order to volunteer on the ESHS campus (including parents). Once you go through the approval process you will be cleared to volunteer across the entire District.  
+
+#### Getting Started
+Set up a meeting with [Shantai Turner](mailto:sturner@esusd.k12.ca.us) from the District to initiate the approval process. She will provide you with the paperwork that needs to be signed and will answer any questions that you may have about the process. She will also provide you with the form you need to provide to the finger printing service. 
 
 #### TB test
-*Where is the test taken?*  
-*Who administers it?*  
-*How much does it cost?*  
-*How soon are the results made available?*  
-*How should the results be sent back to the district?*  
-
-#### Background check
-*How is this process initiated?  What form do you fill out?*  
-*How long does this take?*  
+Cost for the TB test may vary, but it may be covered by your insurance. You may take the TB test with your own personal physician or at any walk in clinic, such as a CVS minute clinic which administers the test for $30. The TB test is a 2 step process, typically the [TB Skin Test](http://www.webmd.com/a-to-z-guides/tuberculin-skin-tests#1) is administered one day and then you must go back within 48-72 hours to get screened for the results. If the skin test is inconclusive you may have to take a chest X-ray to get cleared. A copy of the results should be sent back to Shantai Turner in order to get cleared.
 
 #### Fingerprinting
 *Is this needed?*  
