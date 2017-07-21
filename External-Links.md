@@ -4,7 +4,7 @@
 - [Team Website](http://eshsrobotics.wpengine.com/) - Coming Soon.
 
 ### FRC
-- [Official Site](https://www.firstinspires.org/)
+- [FirstInspires.org](https://www.firstinspires.org/) - Official Site
 - [Chief Delphi](https://www.chiefdelphi.com/forums/portal.php) - Unnofficial FRC community forum
 - [Andy Mark](http://www.andymark.com/default.asp) - Official FRC parts supplier
 
