@@ -3,7 +3,7 @@ Officers of the El Segundo High School Robotics Club guide the club forward in a
 
 ## Officer and Captain Roles
 ### President
-The president is responsible for team oversight and overall management. He or she maintains a vision for the team, creating plans and performing actions to reach the vision. To successfully lead the team in the best way possible, the president must communicate effectively and efficiently with a variety people, including students, mentors, teachers, parents, other officers, and faculty. Pursuing any type of vision requires dedication of the leader to mold it, though the help of his or her fellow Americans. The president is currently responsible for the following:
+The president is responsible for team oversight and overall management. He or she maintains a vision for the team, creating plans and performing actions to reach the vision. To successfully lead the team in the best way possible, the president must communicate effectively and efficiently with a variety people, including students, mentors, teachers, parents, other officers, and faculty. Pursuing any type of vision requires dedication of the leader to mold it, though the help of his or her fellow Americans. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of two years. The president is currently responsible for the following:
 * Contribute to the fabrication of Robotics Member Application Forms by describing each competition, the level of a competition's required commitment, and the code of content.
 * Collection of Robotics Member Application Forms
 * The solidification of a list of mentors for the school year
@@ -15,7 +15,7 @@ The president is responsible for team oversight and overall management. He or sh
 * Manages the El Segundo High School Robotics Club electronic mail account and checks e-mails within a reasonable amount of time
 
 ### Vice President
-The vice president, much like the president, is necessary for the overall operation of the Robotics Club. He or she is required to be present will all meetings the president undertakes. In addition, the vice president must substitute flawlessly and quickly in place of the president at any point in time, whether the president is on vacation, absent, or missing. The vice president is currently responsible for the following:
+The vice president, much like the president, is necessary for the overall operation of the Robotics Club. He or she is required to be present will all meetings the president undertakes. In addition, the vice president must substitute flawlessly and quickly in place of the president at any point in time, whether the president is on vacation, absent, or missing. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of two years. The vice president is currently responsible for the following:
 * The updating of the Robotics Calendar which includes, but is not limited to, meeting dates, competitions, fundraising events, S.T.E.M. nights, recruitment events, and parties
 * Must organize the fabrication of team shirts through companies and the picking up such t-shirts by 31 October.
 * Contributes to the organization of competitions, fabrication of calendars, timelines, and gantt charts, and the assistance of individuals whom request support or help, including the marketing and programming team
@@ -23,12 +23,12 @@ The vice president, much like the president, is necessary for the overall operat
 * Manages the El Segundo High School Robotics Club electronic mail account and checks e-mails within a reasonable amount of time
 
 ### Treasurer Officer
-The treasurer is responsible for keeping track of the income expenditure of the El Segundo High School Robotics Club.  He or she must track purchases made by the club and determine if the given income can be allotted properly to purchase needed equipment or technology. The treasurer is responsible for the following:
+The treasurer is responsible for keeping track of the income expenditure of the El Segundo High School Robotics Club.  He or she must track purchases made by the club and determine if the given income can be allotted properly to purchase needed equipment or technology. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The treasurer is responsible for the following:
 * The coordination and planning of fundraisers, including restaurant, movie night, and other fundraisers which contribute to the purchase of vital supplies, gear, and other robotics related equipment
 * The recording of secure transactions from the ASB account and the Ed! Foundation Account
 
 ### Secretary Officer
-The secretary is responsible for a multitude of tasks, such as the documentation of attendance sheets, and the overall responsibility to increase awareness of the Robotics Club. The treasurer is responsible for the following:
+The secretary is responsible for a multitude of tasks, such as the documentation of attendance sheets, and the overall responsibility to increase awareness of the Robotics Club. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The treasurer is responsible for the following:
 * The fabrication of attendance sheets that are required to be signed by all students and officers
 * The tabulation of attendance data received by students
 * The collection and recording of member forms, which includes contracts and permission slips
@@ -38,7 +38,7 @@ The secretary is responsible for a multitude of tasks, such as the documentation
 * The documentation of notes or assigned tasks during meetings, wherever the meeting takes place
 
 ### FRC Captain
-The FRC captain is responsible for the success of the FIRST Robotics Competition. He or she must demonstrate proficiency in communication with a variety of people in different position to promote the development of the competition. The FRC captain is responsible for the following:
+The FRC captain is responsible for the success of the FIRST Robotics Competition. He or she must demonstrate proficiency in communication with a variety of people in different position to promote the development of the competition. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The FRC captain is responsible for the following:
 * The recruitment of team members through the advertising of the current FRC challenge
 * Distributing FRC related material to the members who are participating in the FRC competition
 * Posting of meeting updates to the FRC bulletin board
@@ -49,7 +49,7 @@ The FRC captain is responsible for the success of the FIRST Robotics Competition
 * Accountable for a clean lab after each meeting such that the lab is clean for classroom use
 
 ### VRC Captain
-The FRC captain is responsible for the success of the FIRST Robotics Competition. He or she must demonstrate proficiency in communication with a variety of people in different position to promote the development of the competition. The VRC captain is responsible for the following:
+The FRC captain is responsible for the success of the FIRST Robotics Competition. He or she must demonstrate proficiency in communication with a variety of people in different position to promote the development of the competition. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The VRC captain is responsible for the following:
 * The recruitment of team members through the advertising of the current VRC challenge
 * Distributing VRC related material to the members who are participating in the VRC competition
 * Posting of meeting updates to the VRC bulletin board
@@ -63,13 +63,13 @@ The FRC captain is responsible for the success of the FIRST Robotics Competition
 * Planning upcoming deadlines and responsible for keeping the members of the VRC competition on track
 
 ### Drone Captain
-The drone captain is responsible for the success of the drone club. He or she must demonstrate proficiency in the fabrication of drones and other remotely piloted vehicles while simultaneously providing support for other team members in the drone club. The drone captain is responsible for the following:
+The drone captain is responsible for the success of the drone club. He or she must demonstrate proficiency in the fabrication of drones and other remotely piloted vehicles while simultaneously providing support for other team members in the drone club. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The drone captain is responsible for the following:
 * Recruitment of team members to the drone club through the advertising of the drone club
 * Contacting sponsorships to fund the purchases of equipment vital to the drone club
 * Contacting mentors for the help of designing and fabricating drones
 
 ### Marketing and Outreach Officer
-The marketing and outreach lead is responsible for the fabrication of marketing tools and websites in addition to the collection of data received from websites and other media sources. Furthermore, the individual that holds the position must manage club advertisements, whether the advertisement is school-wide or distributed throughout the internet. The marketing and outreach lead is responsible for the following:
+The marketing and outreach lead is responsible for the fabrication of marketing tools and websites in addition to the collection of data received from websites and other media sources. Furthermore, the individual that holds the position must manage club advertisements, whether the advertisement is school-wide or distributed throughout the internet. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The marketing and outreach lead is responsible for the following:
 * The creation of reposition of logos on t-shirts
 * Researches ideas to promote the development of promotional items which includes wristbands, buttons, flags, and other items
 * Fabricates and develops club advertisements and flyers which includes brochure and flyers
@@ -79,7 +79,7 @@ The marketing and outreach lead is responsible for the fabrication of marketing 
 * Helps in the coordination of S.T.E.A.M. night at the Richmond Street Elementary School and Center Street Elementary School
 
 ### Media Manager and Webmaster Officer
-The webmaster and media manager is responsible for the management of the website and media. He or she must have the ability to coordinate with mentors concerning the state of the web page, organize storage systems, and track achievements. The media manager and webmaster is responsible for the following:
+The webmaster and media manager is responsible for the management of the website and media. He or she must have the ability to coordinate with mentors concerning the state of the web page, organize storage systems, and track achievements. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The media manager and webmaster is responsible for the following:
 * Setting up the cloud data system for confidential documents that cannot be stored in this repository
 * Track the collection of photographs and video files and upload them to the cloud data system
 * Continuously update the website of the Robotics Team no later than one day after any meeting day
@@ -88,7 +88,7 @@ The webmaster and media manager is responsible for the management of the website
 * The updating of website including scholarships and internships are currently offered or will be offered in the future
 
 ### Safety and Power Tools Officer
-The safety officer promotes safety though the use of industry-standard decorum that prevents individuals participating in the Robotics Club from injuring themselves or their team mates. In addition, he or she must have the ability to enforce the lab rules through verbal communication efficiently and effectively to minimize total fatalities and injuries. The safety and power tools officer is responsible for the following:
+The safety officer promotes safety though the use of industry-standard decorum that prevents individuals participating in the Robotics Club from injuring themselves or their team mates. In addition, he or she must have the ability to enforce the lab rules through verbal communication efficiently and effectively to minimize total fatalities and injuries. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The safety and power tools officer is responsible for the following:
 * The creation of a lab safety poster which includes the lab rules and promoted the message of safety and accountability of all member of the Robotics Club
 * The creation of safety video that demonstrates lab safety
 * Must be knowledgable of lab equipment and tools and be able to efficiently communicate the use of such power tools to other club members
@@ -99,7 +99,7 @@ The safety officer promotes safety though the use of industry-standard decorum t
 * Responsible and accountable for the overall treatment and cleanliness of the lab
 
 ### 3D Printer and Laser Cutter Officer
-The three dimensional printer and laser cutter officer is responsible for the tracking of three dimensional printing orders. He or she must satisfy requests fairly between all sectors of the Robotics Club in addition to personal requests (which may cost currency to the user requesting to print). The only individuals able to access the three dimensional printer are the president, vice president, mentors and the 3D printer and laser cutter officer. The 3D printer and laser cutter officer is responsible for the following:
+The three dimensional printer and laser cutter officer is responsible for the tracking of three dimensional printing orders. He or she must satisfy requests fairly between all sectors of the Robotics Club in addition to personal requests (which may cost currency to the user requesting to print). The only individuals able to access the three dimensional printer are the president, vice president, mentors and the 3D printer and laser cutter officer. He or she must have a minimum GPA of a 3.0 and be in the robotics club for a minimum of one year. The 3D printer and laser cutter officer is responsible for the following:
 * The operating and troubleshooting of the 3D printer and laster cutter
 * The creation of a system that maximizes the total number of meters cubed printed per month without sacrificing time or emotional stress
 * Completes forms and notifies teachers when the 3D printer or laser cutter requires parts to be replaced
