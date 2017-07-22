@@ -26,3 +26,23 @@ The vice president, much like the president, is necessary for the overall operat
 The treasurer is responsible for keeping track of the income expenditure of the El Segundo High School Robotics Club.  He or she must track purchases made by the club and determine if the given income can be allotted properly to purchase needed equipment or technology. The treasurer is responsible for the following:
 * The coordination and planning of fundraisers, including restaurant, movie night, and other fundraisers which contribute to the purchase of vital supplies, gear, and other robotics related equipment
 * The recording of secure transactions from the ASB account and the Ed! Foundation Account
+
+### Secretary
+The secretary is responsible for a multitude of tasks, such as the documentation of attendance sheets, and the overall responsibility to increase awareness of the Robotics Club. The treasurer is responsible for the following:
+* The fabrication of attendance sheets that are required to be signed by all students and officers
+* The tabulation of attendance data received by students
+* The collection and recording of member forms, which includes contracts and permission slips
+* The daily updating of announcements and important information through the use of the bulletin boards in the front of the Engineering Lab
+* The submitting and scheduling of announcements to the school-wide bulletin, whether on the website or over the announcements
+* The creation and/or approval of flyers and posters that are allotted or distributed within the perimeter of campus
+* The documentation of notes or assigned tasks during meetings, wherever the meeting takes place
+
+### Marketing and Outreach Lead
+The marketing and outreach lead is responsible for the fabrication of marketing tools and websites in addition to the collection of data received from websites and other media sources. Furthermore, the individual that holds the position must manage club advertisements, whether the advertisement is school-wide or distributed throughout the internet. The marketing and outreach lead is responsible for the following:
+* The creation of reposition of logos on t-shirts
+* Researches ideas to promote the development of promotional items which includes wristbands, buttons, flags, and other items
+* Fabricates and develops club advertisements and flyers which includes brochure and flyers
+* The solidification of a team of sponsors for the school year and the management of sponsorship funds such that no single competition or sub-group within the Robotics Club gains a disproportional amount of funding currency
+* Maintains the equalization of sub-groups within the robotics club such that club captains are prohibited from joining the  marketing team or any team that give their sector of the robotics club an unfair advantage
+* Coordination and setup of the El Segundo Middle School S.T.E.M recruitment program, which occurs during lunch of the months April or May
+* Helps in the coordination of S.T.E.A.M. night at the Richmond Street Elementary School and Center Street Elementary School 
