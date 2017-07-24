@@ -24,7 +24,7 @@ VEX EDR Bumper Switch | VEX EDR Ultrasonic Sensor | VEX EDR LED Light | VEX EDR 
 
 
 #### VEX PRO
-VEX PRO is designed for High School Students and higher education. Similar to VEX, the frame is composed of metal; however, the metal is stronger and more durable. The various static and dynamic VEX PRO parts are the most similar to equipment used in contemporary STEM fields, compared with VEX EDR and VEX IQ. Photographs of VEX PRO Equipment can be seen below this paragraph. The parts do not exactly match up with VEX EDR parts, but there are some similarities in the functioning of the parts. El Segundo High School does not participate in the VEX PRO competition; however, the school does participate in the [First Robotics Competition (FRC)](https://github.com/eshsrobotics/database/wiki/FRC), which has structural support systems and movement capabilities most similar to VEX PRO.
+VEX PRO is designed for High School Students and higher education. Similar to VEX, the frame is composed of metal; however, the metal is stronger and more durable. The various static and dynamic VEX PRO parts are the most similar to equipment used in contemporary STEM fields, compared with VEX EDR and VEX IQ. Photographs of VEX PRO Equipment can be seen below this paragraph. The parts do not exactly match up with VEX EDR parts, but there are some similarities in the functioning of the parts. There is no such thing as a VEX PRO competition; however, the VEX PRO parts can be used in competitions such as the [FIRST Robotics Competition (FRC)](https://github.com/eshsrobotics/database/wiki/FRC), which the high school does participate in.
 
 VEX PRO Motor (Sim) | VEX PRO DC Motor | VEX Wheel, Gear, and Motor (3D Render) | VEX PRO Robot
 --- | --- | --- | ---
