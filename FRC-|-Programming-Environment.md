@@ -17,3 +17,11 @@
  - Click Next and select all folders. 
 
 ### Version control
+Robotics programmers for the ESHS FRC team are expected to check their code into version control on a regular basis.  (The alternative, storing code on easily-misplaced USB sticks, has been tried in the past, and is completely untenable.)  At the time of writing, we are using Git for source control.
+
+Please note that Git and GitHub are *not* the same thing, any more than "streaming video" and "YouTube" are the same thing.  GitHub's just the hosting provider we happen to be using right now.  Git is the source control system we'd use whether GitHub was accessible to us or not.
+
+This wiki page you're reading right now is part of the database [database](https://github.com/eshsrobotics/database) Git repository.  We tend to use a separate wiki repository for each year's robot:
+* (2016)[https://github.com/eshsrobotics/2016bot]
+* (2017)[https://github.com/eshsrobotics/2017bot]
+If the repository does not yet exist and we need to check code in, please create it.
