@@ -1,3 +1,5 @@
+# **_15 SCHOOL WEEKS UNTIL KICKOFF_**
+
 ## Getting Started
 FRC is a robotics competition that is hosted by the company FIRST. FIRST, also known as "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions (besides FIRST), each of which is targeted to a different age group.
 
