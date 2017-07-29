@@ -1,5 +1,6 @@
 ### General
 - [Slack](https://eshs-robotics.slack.com) - The P.O.T.A.T.O.E.S. official communication channel.
+- [Auto Join Slack](https://eshs-robotics.herokuapp.com/) - Requires invite code.
 - [Team Website](http://eshspotatoes.com) - Current.
 - [Team Website](http://eshsrobotics.wpengine.com/) - Coming Soon.
 
