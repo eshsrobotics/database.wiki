@@ -4,7 +4,7 @@
 FRC is a robotics competition that is hosted by the company FIRST. FIRST, also known as "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions (besides FIRST), each of which is targeted to a different age group.
 
 Below shows the robotics competitions FIRST hosts.
-![FRC](https://lh6.googleusercontent.com/2iIk7z_rlyW7so9g15AKHbtxwvdHzDhnCltogTBaL0swLIml4RZqZo5VZnRGbbAskexxvXD4h6L0vno=w1221-h715)
+![FRC](http://i.imgur.com/IfnYaBe.png)
 
 The El Segundo High School Robotics Team currently participates in FRC, also known as the FIRST Robotics Competition.
 
