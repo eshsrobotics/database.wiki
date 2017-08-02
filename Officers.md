@@ -1,5 +1,7 @@
 # Overview
-Officers of the El Segundo High School Robotics Club guide the club forward in a new and fresh direction by cooperating with mentors and teachers alike. Their unique ability to guide teams to success comes from a multitude of disciplines. All members of the club have the potential to become an officer. Hardcore dedication to the core principles of the club, high quality workmanship, and the ability to communicate effectively with students and adults alike are key traits of well-polished officers. Below are the officer positions, descriptions, and specifications.
+Officers of the El Segundo High School Robotics Club guide the club forward in a new and fresh direction by cooperating with mentors and teachers alike. Their unique ability to guide teams to success comes from a multitude of disciplines. All members of the club have the potential to become an officer. Hardcore dedication to the core principles of the club, high quality workmanship, and the ability to communicate effectively with students and adults alike are key traits of well-polished officers. Below are the officer positions, descriptions, and specifications in addition to a diagram of the team structure.
+
+![Team Structure Diagram](https://raw.githubusercontent.com/eshsrobotics/database/master/wiki-files/Team%20Structure%20Diagram.png)
 
 ## Officer and Captain Roles
 ### President
@@ -68,7 +70,7 @@ The drone captain is responsible for the success of the drone club. He or she mu
 * Contacting sponsorships to fund the purchases of equipment vital to the drone club
 * Contacting mentors for the help of designing and fabricating drones
 
-### Marketing and Outreach Officer
+### Marketing Lead
 The marketing and outreach lead is responsible for the fabrication of marketing tools and websites in addition to the collection of data received from websites and other media sources. Furthermore, the individual that holds the position must manage club advertisements, whether the advertisement is school-wide or distributed throughout the internet. He or she must have a minimum GPA of a 3.0 and have been in the Robotics Club for a minimum of one year. The marketing and outreach lead is responsible for the following:
 * The creation or repositioning of logos on t-shirts
 * Researches ideas to promote the development of promotional items which includes wristbands, buttons, flags, and other objects
@@ -78,7 +80,7 @@ The marketing and outreach lead is responsible for the fabrication of marketing 
 * Coordination and setup of the El Segundo Middle School S.T.E.M recruitment program, which occurs during lunch of the months April or May
 * Helps in the coordination of S.T.E.A.M. night at the Richmond Street Elementary School and Center Street Elementary School
 
-### Media Manager and Webmaster Officer
+### WebMaster and Media Manager
 The webmaster and media manager is responsible for the management of the website and media. He or she must have the ability to coordinate with mentors concerning the state of the web page, organize storage systems, and track achievements. He or she must have a minimum GPA of a 3.0 and have been in the Robotics Club for a minimum of one year. The media manager and webmaster is responsible for the following:
 * Setting up the cloud data system for confidential documents that cannot be stored in this repository
 * Track the collection of photographs and video files and upload them to the cloud data system or the repository
