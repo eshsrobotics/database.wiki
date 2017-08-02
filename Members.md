@@ -1,2 +1,6 @@
-* Overview
-Are you interested in the Robotics Club? If you are, you've come to the right place! Here you can learn everything about the robotics club!
+# Overview
+Welcome to the El Segundo High School Robotics Club! Here, members build robotics ranging in size from a trash can to the height of a humanoid object. Members, or the P.O.T.A.T.O.E.S. participate in competitions such as the [VEX Robotics Competition](https://github.com/eshsrobotics/database/wiki/VRC) and the [FIRST Robotics Competition](https://github.com/eshsrobotics/database/wiki/FRC).
+
+## Who are We
+
+## What we Do
