@@ -17,7 +17,6 @@ The club is always on the lookout for new sponsors.  If you know an organization
 In order to keep the robotics lab open after school hours, it needs to be under the watchful eye of a teacher or adult mentor.  Having a list of willing chaperones is also important for other activities the club partakes in.
 
 ### District Approval Process
-
 To ensure the safety of our students the El Segundo Unified School District has a standardized process which all mentors must undergo in order to volunteer on the ESHS campus (including parents). Once you go through the approval process you will be cleared to volunteer across the entire District.  
 
 #### Getting Started
@@ -27,7 +26,7 @@ Set up a meeting with [Shantai Turner](mailto:sturner@esusd.k12.ca.us) from the 
 Cost for the TB test can vary, but it may be covered by your insurance. You can take the TB test with your own personal physician or at any walk in clinic, such as a CVS minute clinic which administers the test for $30. The TB test is a 2 step process, typically the [TB Skin Test](http://www.webmd.com/a-to-z-guides/tuberculin-skin-tests#1) is administered one day and then you must go back within 48-72 hours to get screened for the results. If the skin test is inconclusive you may have to take a chest X-ray to get cleared. Send a copy of the results back to Shantai Turner.
 
 #### Fingerprinting
-Live Scan Fingerprinting services are available at the [El Segundo Police Department](https://goo.gl/maps/Uh13Je4yBn92) for $30(cash only) and the [UPS Store on Main St](https://goo.gl/maps/icHHUeNuiCF2) for $20. You must supply them with the form given to you by Mrs. Turner so that the results can be sent back to the district. 
+Live Scan Fingerprinting services are available at the [El Segundo Police Department](https://goo.gl/maps/Uh13Je4yBn92) for $30 (cash only) and the [UPS Store on Main St](https://goo.gl/maps/icHHUeNuiCF2) for $20. You must supply them with the form given to you by Mrs. Turner so that the results can be sent back to the district. 
 
 #### Online training
 All district approved mentors must complete an [online training course](https://www.in2vate.com/ascip/index.cfm) to complete the clearance process. The training course is a few hours long but you can complete it over time and pick up where you last left off. Mrs. Turner will provide you with a login and password to the course.
