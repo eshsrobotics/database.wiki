@@ -1,5 +1,3 @@
-## Everything you need to know as a proud parent of a P.O.T.A.T.O.
-
 ## Reasons why any student should be a member of the El Segundo High School Robotics Club
 ### Experience
 Your child will be able to experience STEM opportunities that were never available at the Middle School. These opportunities range from learning how to network a computer system, designing a robot the size of a coffee table, or making miniature robots within a small group of people. There are so many activities to join within the Robotics club; for example, VRC, FRC, and CyberPatriots all help develop lifelong STEM skills. Having STEM experience is important for any student. 
