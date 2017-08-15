@@ -1,7 +1,7 @@
 # Overview
 Officers of the El Segundo High School Robotics Club guide the club forward in a new and fresh direction by cooperating with mentors and teachers alike. Their unique ability to guide teams to success comes from a multitude of disciplines. All members of the club have the potential to become an officer. Hardcore dedication to the core principles of the club, high quality workmanship, and the ability to communicate effectively with students and adults alike are key traits of well-polished officers. Below are the officer positions, descriptions, and specifications in addition to a diagram of the team structure.
 
-![Team Structure Diagram](https://raw.githubusercontent.com/eshsrobotics/database/master/wiki-files/Team%20Structure%20Diagram.png)
+![Team Structure Diagram](https://raw.githubusercontent.com/eshsrobotics/database/00ceb63bff17480a3a970d48c3c40bb5ace73086/wiki-files/Team%20Structure%20Diagram.png)
 
 ## Officer and Captain Roles
 ### President
