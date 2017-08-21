@@ -19,5 +19,22 @@ Robot-C is the programming language that empowers users to instruct their robot 
 ![RobotC](https://lh4.googleusercontent.com/sPWI5HLnlxWsOFZUCTOvlXCP0ZDY9JlPOjSTrhLbjp900WGBb_Jo5zhJgvvhtXd1jZBlzuMTpRhvILw=w1250-h715)
 
 ### Installation
+At the current time, students are not able to download RobotC to their home computers. This is because RobotC is a paid software that is bundled with VRC equipment that is bought by the team. Because of this, it is imperative that programmers maximize the efficiency of their time spend in the Robotics Lab.
 
 ### Version control
+#### Overview
+Version control is not just limited to RobotC, but any project that involves tracking files that were modified multiple times in its lifetime. The El Segundo High School Robotics Club uses Git as a version control system. The website GitHub allows the club to use the Git version control system for free of charge, as long as all the files are public. Remember that GitHub is the website and Git is the version control system.
+#### Git Commands
+Git allows programmers to track and update different versions of the same file. Below are some common commands that programmers must learn how to use to be an efficient and effective programmer. This is by no means an exhaustive list, but an important list.
+##### "git clone"
+Fully clones a repository, or project from a particular website or database
+##### "git status"
+Determines the status of files in a repository and checks whether or not they are added to the repository or are updated
+##### "git add"
+Adds a file to a Git repository
+##### "git commit"
+Commits certain files by making the recently changed files ready for pushing to the database or website
+##### "git push"
+Causes the changes made to a program on the local computer to update on a database or website
+##### "git pull"
+Checks if there are any newer versions of a program on the database of website, and downloads said newer version of the program
