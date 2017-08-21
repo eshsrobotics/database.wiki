@@ -1,4 +1,5 @@
-# **_15 SCHOOL WEEKS UNTIL KICKOFF_**
+# **_[15 SCHOOL WEEKS](https://www.tickcounter.com/countdown/256805/frc-kickoff-date) UNTIL [KICKOFF](https://www.firstinspires.org/node/5716)_**
+
 
 ## Getting Started
 FRC is a robotics competition that is hosted by the company FIRST. FIRST, also known as "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions (besides FIRST), each of which is targeted to a different age group.
