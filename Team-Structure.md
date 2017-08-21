@@ -64,12 +64,6 @@ The FRC captain is responsible for the success of the FIRST Robotics Competition
 * Organizes and delegates small teams
 * Planning upcoming deadlines and responsible for keeping the members of the VRC competition on track and on task
 
-### Drone Captain
-The drone captain is responsible for the success of the drone club. He or she must demonstrate proficiency in the fabrication of drones and other remotely piloted vehicles while simultaneously providing support for other team members in the drone club. He or she must have a minimum GPA of a 3.0 and have been in the Robotics Club for a minimum of one year. The drone captain is responsible for the following:
-* Recruitment of team members to the drone club through the advertising of the drone club
-* Contacting sponsorships to fund the purchases of equipment vital to the drone club
-* Contacting mentors for the help of designing and fabricating drones
-
 ### Marketing Lead
 The marketing and outreach lead is responsible for the fabrication of marketing tools and websites in addition to the collection of data received from websites and other media sources. Furthermore, the individual that holds the position must manage club advertisements, whether the advertisement is school-wide or distributed throughout the internet. He or she must have a minimum GPA of a 3.0 and have been in the Robotics Club for a minimum of one year. The marketing and outreach lead is responsible for the following:
 * The creation or repositioning of logos on t-shirts
