@@ -1,8 +1,6 @@
-# Overview
-Welcome to the El Segundo High School Robotics Club! Here, members build robotics ranging in size from a trash can to the height of a humanoid object. Members, or the P.O.T.A.T.O.E.S. 
-
-## Who are We
-We are a dedicate group of people that love to work with robots! With a history that goes back for 10 years, the El Segundo High School Robotics Team, or P.O.T.A.T.O.E.S. is a tight-knit community that focuses on collaboration with one another.
+# El Segundo High School Robotics Club "P.O.T.A.T.O.E.S."
+## Who we are
+Welcome to the El Segundo High School Robotics Club! Here, members build robotics ranging in size from a trash can to the height of a humanoid object. We are a dedicate group of people that love to work with robots! With a history that goes back for 10 years, the El Segundo High School Robotics Team, or P.O.T.A.T.O.E.S. is a tight-knit community that focuses on collaboration with one another.
 
 ## What we Do
 Club members work in various groups and either compete in teams to participate in a competition, or participate in the planning and creating stage of the club by becoming an officer or working in marketing. We participate in competitions such as the [VEX Robotics Competition](https://github.com/eshsrobotics/database/wiki/VRC) and the [FIRST Robotics Competition](https://github.com/eshsrobotics/database/wiki/FRC) to expand their knowledge related to robots. Members can also contribute to the club by fabricating powerful marketing material through the use of cinematographic, photographic, and graphical methods. Members participate in a truly diverse environment by collaborating to reach a common goal. Club organization and specific roles of members can be found on the [team structure](https://github.com/eshsrobotics/database/wiki/Team-Structure) wiki page.
