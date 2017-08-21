@@ -1,9 +1,12 @@
 ## Reasons why any student should be a member of the El Segundo High School Robotics Club
 ### Experience
-Your child will be able to experience STEM opportunities that were never available at the Middle School. These opportunities range from learning how to network a computer system, designing a robot the size of a coffee table, or making miniature robots within a small group of people. There are so many activities to join within the Robotics club; for example, VRC, FRC, and CyberPatriots all help develop lifelong STEM skills. Having STEM experience is important for any student. 
+Your student will be able to experience STEM opportunities that were never available at the Middle School. These opportunities range from learning how to network a computer system, designing a robot the size of a coffee table, or making miniature robots within a small group of people. There are so many activities to join within the Robotics club; for example, VRC, FRC, and CyberPatriots all help develop lifelong STEM skills. Having STEM experience is important for any student.
+## Not Just for STEM Folks
+Students that do not want to pursue a STEM career in life can still join the Robotics Club and contribute with their valuable skills. Club members that are interested in cinematography, photography, or graphic design all can join the robotics club and contribute by creating marketing posters, video trailers, or other marketing material. Becoming a part of the robotics experience can be achieved by truly any individual who is willing to put in the effort and time at weekly meetings.
 
 ## Valuable Student Members and Amazing Mentors
-The El Segundo Robotics Club is filled with dedicated members. These dedicated members span across all groups of the Robotics club, constructing an environment of "I can't wait to build some robots!"
+### Members
+The El Segundo Robotics Club is filled with dedicated members. These dedicated members span across all groups of the Robotics club, constructing an environment of "I can't wait to build some robots!" Some members are veterans who have been in the club throughout all four years of high school; others have recently joined their Freshman year and are eagerly awaiting to get started.
 ### Mentors
 Valuable mentors help students interpret STEM knowledge that is important nationwide across the private and public sector of education, business, and government. The insights they give and the advice they share are crucial in the fast-developing world of technology, artificial intelligence, and computer architecture.
 
