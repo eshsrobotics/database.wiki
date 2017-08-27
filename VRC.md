@@ -4,6 +4,8 @@ Welcome to the VRC GitHub Community Wiki! VRC, also known as the VEX Robotics Co
 
 The two current officers are Edwin Kofler and Eli Helmer. Together, we plan to introduce you to the VEX Robotics Competition through the extensive use of interactive activities that put your knowledge to the test.
 
+Official information for the 2017-2018 "In the Zone" VRC competition can be found [here](https://www.vexrobotics.com/vexedr/competition/vrc-current-game)
+
 ## What is VRC?
 
 VRC, also known as the VEX Robotics Competition, is an international company that facilitates VEX robotics competitions. There are three types of Vex Robotics Competitions, each of which are annual and targeted to a different age group.
