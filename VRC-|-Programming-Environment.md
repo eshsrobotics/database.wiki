@@ -1,27 +1,34 @@
 ## Getting Started
 One of the official programming software for VRC is known as RobotC, which is a programming language derived from a popular programing language, known as "C". RobotC allows users to easily initialize, synthesize, and analyze programs designed for VEX EDR robots. From this section of the Wiki, you will learn the basics of RobotC and how use it with the physical VEX Cortex.
 
-### Hardware/Software Overview
+## Hardware/Software Overview
 
-#### RobotC
-RobotC, as stated above, is used to initialize, synthesize, and analyze programs.
-##### Initialize
+### RobotC
+RobotC, as stated above, is used to initialize, synthesize, and analyze programs. A photograph of the main interface can be seen below.
+![Photograph of the Application RobotC for VRC](https://s10.postimg.org/wzkyrw6t5/Photo_Robot_C.png)
+#### Initialize
 RobotC allows users to open up programs created by the RobotC. Many files can be opened at once through a single window. The different files are shown as separate tabs, analogous to the different tabs internet browsers have. The UI, or user interface, allows users to open windows or perform certain actions in many ways. Users can perform an action using the top menu bar using the separate "File", "Edit", "View", "Robot", "Window", and "Help" menus. Alternatively, users can perform actions by using the ribbon menu, which holds the familiar icons such as "Save", "Save as", and "Open file" in addition to the unfamiliar icons such as "Motor and Sensor Setup", "Firmware Download", "Compile Program", and "Download to Robot". After reading the end of this article, you will be able to familiarize yourself with the unfamiliar buttons.
-##### Synthesize
+#### Synthesize
 Users will be able to synthesize different RobotC programs; each separate program is usually designed for a different robot. Each program contains lines of code that are used to control the VEX Robot's every move and action. For example the following line of code, or command "startMotor(Motor1, 64)" sets a motor called "Motor1" to the speed of "64". But who tells Motor1 to rotate at the speed of "64"? In fact, the VEX Cortex coordinates the robot's activities by reading the commands that the student wrote; you will learn more about as the reader reads the article.
-##### Analyze
+#### Analyze
 The analyzation of one's own program is vital for any programer to learn and master. Often enough, discrepancies in the program, also known as bugs, can be discovered while the program is running. It is important to fix these discrepancies to ensure a working robot that obeys all commands without error. RobotC includes a built-in debugger, allowing programmers to analyze sensor readings in addition to analyzing the program's response to the sensor information. If there is an error between the sensor reading and the program reaction, the user must fix the error and prevent future errors from occurring again. Sometimes, the program needs to be proofread multiple times to maximize the preventability of bugs.
-
-#### Git
-
-#### Robot-C
-Robot-C is the programming language that empowers users to instruct their robot to perform actions. The photograph below is a brief preview of the application. More about Robot-C is available via the slideshow presentation on Slack.
-![RobotC](https://lh4.googleusercontent.com/sPWI5HLnlxWsOFZUCTOvlXCP0ZDY9JlPOjSTrhLbjp900WGBb_Jo5zhJgvvhtXd1jZBlzuMTpRhvILw=w1250-h715)
 
 ### Installation
 At the current time, students are not able to download RobotC to their home computers. This is because RobotC is a paid software that is bundled with VRC equipment that is bought by the team. Because of this, it is imperative that programmers maximize the efficiency of their time spend in the Robotics Lab.
 
-### Version control
+### Commands
+Programmers can use a number of commands to control their robot. Once these commands are known, programming the Robot is faster and more efficient.
+A few internet guides can be found using the following links:
+##### Official RobotC Wiki
+http://www.robotc.net/wikiarchive/General
+
+##### Unofficial Helpful PDFs
+* http://seaquamrobotics.wikispaces.com/file/view/Programming+guide.pdf
+* http://engineering.nyu.edu/gk12/amps-cbri/pdf/RobotC%20FTC%20Books/ROBOTC_Training_Guide.pdf
+* http://www.education.rec.ri.cmu.edu/fire/media/cortex_startup.pdf
+* http://cdn.robotc.net/pdfs/vex/curriculum/Fundamentals%20-%20ROBOTC%20Programming.pdf
+
+### Version control and Git
 #### Overview
 Version control is not just limited to RobotC, but any project that involves tracking files that were modified multiple times in its lifetime. The El Segundo High School Robotics Club uses Git as a version control system. The website GitHub allows the club to use the Git version control system for free of charge, as long as all the files are public. Remember that GitHub is the website and Git is the version control system.
 #### Git Commands
