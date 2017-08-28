@@ -20,7 +20,7 @@ At the current time, students are not able to download RobotC to their home comp
 Programmers can use a number of commands to control their robot. Once these commands are known, programming the Robot is faster and more efficient.
 A few internet guides can be found using the following links:
 ##### Official RobotC Wiki
-http://www.robotc.net/wikiarchive/General
+* http://www.robotc.net/wikiarchive/General
 
 ##### Unofficial Helpful PDFs
 * http://seaquamrobotics.wikispaces.com/file/view/Programming+guide.pdf
