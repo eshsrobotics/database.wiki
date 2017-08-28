@@ -25,8 +25,8 @@ Because this list of software caters to the needs of the design, building, and p
     * Allows the installation of CTRELib, a library that is, as of 2017, necessary to interface with CANTalon motor controllers.
 9. [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty)
     * An open-source SSH client.
-10. RobotC
-    * Required IDE and software interface for compiling and uploading programs written in Robot C to VEX Cortex microcontrollers.
+10. [RobotC](http://www.robotc.net/download/vexrobotics/)
+    * Required IDE and software interface for compiling and uploading programs written in Robot C to VEX EDR Cortex microcontrollers.
 11. [Notepad++](https://notepad-plus-plus.org/)
     * An open-source text editor for programmers.  Includes a self-updating plugin infrastructure.
 12. [GNU Emacs](https://www.gnu.org/software/emacs)
