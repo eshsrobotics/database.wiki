@@ -13,27 +13,25 @@ Because this list of software caters to the needs of the design, building, and p
     * The reference Java programming environment.  We generally require a very recent version, if not the latest.
 3. [GitKraken](https://www.gitkraken.com/)
     * A graphical user interface (GUI) for Git, free for non-commercial use.
-4. Hyper
-    * ?
-5. Driver station for FRC
+4. Driver station for FRC
     * Official software.  Required to interface with the RoboRIO, execute its deployed programs, obtain feedback from the RoboRIO, and to halt its operations.
-6. [Cygwin](http://cygwin.com/)
+5. [Cygwin](http://cygwin.com/)
     * An open-source Linux-like programming and runtime environment for Windows.  Includes a self-updating package manager with access to thousands of open-source programs.
-7. [FileZilla](https://filezilla-project.org/)
+6. [FileZilla](https://filezilla-project.org/)
     * Cross-platform, open-source FTP and SSH file transfer client.
-8. CTRE library application
+7. CTRE library application
     * Allows the installation of CTRELib, a library that is, as of 2017, necessary to interface with CANTalon motor controllers.
-9. [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty)
+8. [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty)
     * An open-source SSH client.
-10. [RobotC](http://www.robotc.net/download/vexrobotics/)
+9. [RobotC](http://www.robotc.net/download/vexrobotics/)
     * Required IDE and software interface for compiling and uploading programs written in Robot C to VEX EDR Cortex microcontrollers.
-11. [Notepad++](https://notepad-plus-plus.org/)
+10. [Notepad++](https://notepad-plus-plus.org/)
     * An open-source text editor for programmers.  Includes a self-updating plugin infrastructure.
-12. [GNU Emacs](https://www.gnu.org/software/emacs)
+11. [GNU Emacs](https://www.gnu.org/software/emacs)
     * An advanced open-source text editor for programmers which includes a terminal interface, extensive third-party libraries, and a self-updating plugin infrastructure.
-13. [WinMerge](http://winmerge.org/)
+14. [WinMerge](http://winmerge.org/)
     * An open-source diffing and merging GUI.
-14. [Cmder](http://cmder.net/)
+15. [Cmder](http://cmder.net/)
     * A multi-tabbed terminal capable of running many simultaneous shells.
 
 ## Linux software
