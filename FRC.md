@@ -2,7 +2,7 @@
 
 
 ## Getting Started
-FRC is a robotics competition that is hosted by the company FIRST. FIRST, also known as "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions (besides FIRST), each of which is targeted to a different age group.
+FRC is a robotics competition that is hosted by the organization FIRST. FIRST, or "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions, each of which is targeted to a different age group.
 
 Below shows the robotics competitions FIRST hosts.
 ![FRC](http://i.imgur.com/IfnYaBe.png)
@@ -11,6 +11,8 @@ The El Segundo High School Robotics Team currently participates in FRC, also kno
 
 ### What is FRC?
 FRC, or FIRST Robotics Competition is a robotics competition targeted to students from grade nine to grade twelve. Annually, a new challenge is released. Thousands of teams from around the globe compete to build the best robot that satisfy the constraints given and perform the best on the field. The last three game manuals can be viewed below.
+
+Video: [What is FRC](https://youtu.be/GZXngCu99rs)
 
 [2017 Game Manual "Steamworks"](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
 
