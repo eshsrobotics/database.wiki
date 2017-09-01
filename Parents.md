@@ -4,6 +4,8 @@ Your student will be able to experience STEM opportunities that were never avail
 ## Not Just for STEM Folks
 Students that do not want to pursue a STEM career in life can still join the Robotics Club and contribute with their valuable skills. Club members that are interested in cinematography, photography, or graphic design all can join the robotics club and contribute by creating marketing posters, video trailers, or other marketing material. Becoming a part of the robotics experience can be achieved by truly any individual who is willing to put in the effort and time at weekly meetings.
 
+**Watch**: [FIRST Robotics Impact](https://youtu.be/UdVIv8nPkgY)
+
 ## Valuable Student Members and Amazing Mentors
 ### Members
 The El Segundo Robotics Club is filled with dedicated members. These dedicated members span across all groups of the Robotics club, constructing an environment of "I can't wait to build some robots!" Some members are veterans who have been in the club throughout all four years of high school; others have recently joined their Freshman year and are eagerly awaiting to get started.
