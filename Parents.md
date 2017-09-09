@@ -13,7 +13,7 @@ The El Segundo Robotics Club is filled with dedicated members. These dedicated m
 Valuable mentors help students interpret STEM knowledge that is important nationwide across the private and public sector of education, business, and government. The insights they give and the advice they share are crucial in the fast-developing world of technology, artificial intelligence, and computer architecture.
 
 ## What is required?
-### 50 dollar entrance
-The El Segundo Robotics Club mandates that every student must contribute a 50 dollar entrance fee. The authentication of the 50 dollar fee will allow the Robotics Club to maintain their environment of learning and knowledge base, contributing to your child's STEM experience. In addition, the club fee will increase the efficiency of students participating in the club by providing vital funds for the purchase of safety mechanisms, machines, and other equipment.
+### Entrance Fee
+The El Segundo Robotics Club mandates that every student must contribute a 50 dollar entrance fee. The authentication of the 50 dollar fee will allow the Robotics Club to maintain their environment of learning and knowledge base, contributing to the student's S.T.E.M. experience. In addition, the club fee will increase the efficiency of students participating in the club by providing vital funds for the purchase of machines, marketing materials, supplies and other equipment.
 ### Parent Signature Sheet
 Parents must sign a sheet, documenting that he or she allows his or her child to participate in the El Segundo Robotics Club. The signature form, along with the 50 dollar entrance fee are submitted together to the Robotics Club.
