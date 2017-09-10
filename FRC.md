@@ -19,9 +19,4 @@ Among these annual competitions there are many similarities which can be noted f
 * The field is usually around 27 ft. by 54 ft
 * Every year, the robot must have vision code to analyze inputs from the camera and decide what to do
 
-### Size Comparison
-Robot 1 | Robot 2 | Robot 3
---- | --- | ---
-![size1](http://www.3dprinterworld.com/sites/speh/files/images/frc/frc_1.jpg) | ![size2](http://www.pittpiratesrobotics.com/wp-content/uploads/2012/04/tn_Fluffy-2008.jpg) | ![size3](http://2009.discobots.org/images/boxes/robots.jpg)
-
 **_[15 SCHOOL WEEKS](https://www.tickcounter.com/countdown/256805/frc-kickoff-date) UNTIL [KICKOFF](https://www.firstinspires.org/node/5716)_**
