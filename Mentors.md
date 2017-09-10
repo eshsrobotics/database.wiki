@@ -14,7 +14,7 @@ You can help us to transport people and equipment.  Larger and more spacious veh
 5. **Can you make phone calls?**  
 The club is always on the lookout for new sponsors.  If you know an organization that might be interested in having their logo displayed prominently on a student-built robot, we'd love to talk to you. Donations made to ESHS may be tax deductible.  Please talk to _____ to obtain information find out additional information on the status of your donation.  
 6. **Can you breathe?**  
-In order to keep the robotics lab open after school hours, it needs to be under the watchful eye of a teacher or adult mentor.  Having a list of willing chaperones is also important for other activities the club partakes in. We will be using ______ to sign up willing mentors.  During lab days, it would be helpful if a few parents could come help clean up the lab 20 minutes before the lab closes.  
+In order to keep the robotics lab open after school hours, it needs to be under the watchful eye of a teacher or adult mentor.  Having a list of willing chaperones is also important for other activities the club partakes in. We will be using SignupGenius to sign up willing mentors.  During lab days, it would be helpful if a few parents could come help clean up the lab 20 minutes before the lab closes.  
 ### District Approval Process
 To ensure the safety of our students the El Segundo Unified School District has a standardized process which all mentors must undergo in order to volunteer on the ESHS campus (including parents). Once you go through the approval process you will be cleared to volunteer across the entire District.  
 
