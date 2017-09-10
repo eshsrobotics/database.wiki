@@ -1,6 +1,3 @@
-# **_[15 SCHOOL WEEKS](https://www.tickcounter.com/countdown/256805/frc-kickoff-date) UNTIL [KICKOFF](https://www.firstinspires.org/node/5716)_**
-
-
 ## What is FRC?
 Under strict rules, limited resources, and an intense six-week time limit, teams of students are challenged to raise funds, design a team "brand," hone teamwork skills, and build and program industrial-size robots to play a difficult field game against like-minded competitors. It’s as close to real-world engineering as a student can get. Volunteer professional mentors lend their time and talents to guide each team. Each season ends with an exciting FIRST Championship.
 
@@ -27,4 +24,4 @@ Robot 1 | Robot 2 | Robot 3
 --- | --- | ---
 ![size1](http://www.3dprinterworld.com/sites/speh/files/images/frc/frc_1.jpg) | ![size2](http://www.pittpiratesrobotics.com/wp-content/uploads/2012/04/tn_Fluffy-2008.jpg) | ![size3](http://2009.discobots.org/images/boxes/robots.jpg)
 
-## Concepts
+**_[15 SCHOOL WEEKS](https://www.tickcounter.com/countdown/256805/frc-kickoff-date) UNTIL [KICKOFF](https://www.firstinspires.org/node/5716)_**
