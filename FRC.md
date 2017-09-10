@@ -1,8 +1,12 @@
 # **_[15 SCHOOL WEEKS](https://www.tickcounter.com/countdown/256805/frc-kickoff-date) UNTIL [KICKOFF](https://www.firstinspires.org/node/5716)_**
 
 
-## Getting Started
+## What is FRC?
+Under strict rules, limited resources, and an intense six-week time limit, teams of students are challenged to raise funds, design a team "brand," hone teamwork skills, and build and program industrial-size robots to play a difficult field game against like-minded competitors. It’s as close to real-world engineering as a student can get. Volunteer professional mentors lend their time and talents to guide each team. Each season ends with an exciting FIRST Championship.
+
 FRC is a robotics competition that is hosted by the organization FIRST. FIRST, or "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions, each of which is targeted to a different age group.
+
+Read more at firstinspires.org
 
 Below shows the robotics competitions FIRST hosts.
 ![FRC](http://i.imgur.com/IfnYaBe.png)
