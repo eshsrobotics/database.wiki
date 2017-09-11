@@ -7,13 +7,18 @@ Mentors for the ESHS Robotics club do more than just advise on engineering robot
 For many of our students, FRC represents their first formal engineering experience.  Strong opinions can often lead to tension.  Any mentor patient enough to hear both sides out and come to an amicable resolution will be a valuable asset to the club.
 2. **Are you organized?**  
 One of our biggest challenges is getting the students to stick to one plan and make incremental progress &mdash; in other words, **project management**.  Students can benefit from seeing how a goal-oriented mentor allocates resources, how they organize and prioritize work, and how they deal with FRC's tight build season deadlines.
-3. **Can you cook or supply food?**  
+3. **Would you like to donate to the club?**
+Donations made to ESHS may be tax deductible.  To find out additional information or to contribute, please contact one of the following individuals:
+    * Daniel Horvath, Robotics Engineering Instructor;
+    * Tomas Martinez, Club President;
+    * Shrenil Sharma, Club Treasurer.
+4. **Can you cook or supply food?**  
 You can help the FRC team by hosting meals during build season and during competition.
-4. **Can you drive?**  
+5. **Can you drive?**  
 You can help us to transport people and equipment.  Larger and more spacious vehicles like minivans are especially valuable for transporting the students' finished robots.
-5. **Can you make phone calls?**  
-The club is always on the lookout for new sponsors.  If you know an organization that might be interested in having their logo displayed prominently on a student-built robot, we'd love to talk to you. Donations made to ESHS may be tax deductible.  Please talk to _____ to obtain information find out additional information on the status of your donation.  
-6. **Can you breathe?**  
+6. **Can you make phone calls?**  
+The club is always on the lookout for new sponsors.  If you know an organization that might be interested in having their logo displayed prominently on a student-built robot, we'd love to talk to you.  What's more, the team is always on the lookout for mentors with fundraising experience, especially with nonprofit organizations.
+7. **Can you breathe?**  
 In order to keep the robotics lab open after school hours, it needs to be under the watchful eye of a teacher or adult mentor.  Having a list of willing chaperones is also important for other activities the club partakes in. We will be using SignupGenius to sign up willing mentors.  During lab days, it would be helpful if a few parents could come help clean up the lab 20 minutes before the lab closes.  
 ### District Approval Process
 To ensure the safety of our students the El Segundo Unified School District has a standardized process which all mentors must undergo in order to volunteer on the ESHS campus (including parents). Once you go through the approval process you will be cleared to volunteer across the entire District.  
