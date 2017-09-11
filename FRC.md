@@ -16,10 +16,10 @@ Learn more at [firstinspires.org](https://firstinspires.org)
 
 ## The Competition
 The beginning of the build season is marked by the [_FRC_ Kickoff](https://www.firstinspires.org/node/5716) event where the game is announced and the manual and rulebook is released. After kickoff, teams have six weeks to build a robot designed to perform the challenges specified in the game. The game changes each year and no two games are the same although there are many similarities which can be noted for improved comprehension of the competition.
-* Each game is composed of two alliances, red and blue. Each alliance contains three groups of students; each group of students is usually from a separate school. The alliance of three teams must [coordinate their activities](https://www.youtube.com/watch?v=LmczU17yiGo) to increase the number of points obtained.
-* The drive mechanisms on robots for different competitions are virtually the same
-* The field is usually around 27 ft. by 54 ft
-* Every year, the robot must have vision code to analyze inputs from the camera and decide what to do
+- Every game is composed of two alliances, red and blue, and each alliance is composed of 3 different teams/robots.
+- Each alliance of three must [coordinate their activities](https://www.youtube.com/watch?v=LmczU17yiGo) to increase the number of points obtained.
+- The field is usually around 27 ft. by 54 ft
+- Every year, the robot may use vision tracking code to track targets on the field.
 
 Past games:
 
