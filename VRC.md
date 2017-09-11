@@ -1,21 +1,11 @@
 ## Getting Started
 
-Welcome to the VRC GitHub Community Wiki! VRC, also known as the VEX Robotics Competition, is an annual robotics competition targeted at students in schools across the world. This section of the Wiki is to help you learn and understand the VEX Robotics Competition by explaining the past knowledge and experience from the VRC sector of the El Segundo High School Robotics Club.
-
-The two current officers are Edwin Kofler and Eli Helmer. Together, we plan to introduce you to the VEX Robotics Competition through the extensive use of interactive activities that put your knowledge to the test.
+VRC, also known as the VEX Robotics Competition, is an annual robotics competition targeted at students in schools across the world. In summary, teams build small robots designed to complete simple tasks, such as throwing balls or picking up cubes. Annually, robots go to the competition to test their ability to complete certain tasks.
 
 Official information for the 2017-2018 "In the Zone" VRC competition can be found [here](https://www.vexrobotics.com/vexedr/competition/vrc-current-game)
 
 ## What is VRC?
-
-VRC, also known as the VEX Robotics Competition, is an international company that facilitates VEX robotics competitions. There are three types of Vex Robotics Competitions, each of which are annual and targeted to a different age group.
-
-### VEX IQ
-VEX IQ is targeted to Elementary and early Middle School Students. Robots in VEX IQ are composed of acrylonitrile butadiene styrene (ABS) bricks, also known as "Legos"; they have a higher sophistication and interconnectedness than normal "Lego" bricks. Programs are written through the use of a simplified version of RobotC. Neither El Segundo Elementary School nor El Segundo Middle School participates in the VEX IQ competition.
-
-VEX IQ Bumper Switch | VEX IQ Ultrasonic Sensor | VEX IQ LED Light | VEX IQ Motor | VEX IQ Robot
---- | --- | --- | --- | ---
-![VEX IQ Bumper Switch](http://www.robotshop.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/v/e/vex-iq-bumper-switch.jpg) | ![VEX IQ Ultrasonic Sensor](http://www.robotshop.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/v/e/vex-iq-ultrasonic-distance-sensor_1.jpg) | ![VEX IQ LED Light](http://www.robotmesh.com/media/catalog/product/cache/1/image/1280x/040ec09b1e35df139433887a97daa66f/2/2/228-3010-000---color-led-render-green.png) | ![VEX IQ Motor](http://www.robotshop.com/media/files/images/vex-iq-smart-motor-large.jpg) | ![VEX IQ Robot](http://www.stemfinity.com/image/catalog/HEXBUG/VEX-Robotics/HEXBUG-VEX-IQ-Robotics-Construction-Kit.jpg)
+VRC, also known as the VEX Robotics Competition, is an international company that facilitates VEX robotics competitions. There are three types of VEX Robotics Competitions, each of which are annual and targeted to a different age group. VEX IQ is targeted to Elementary and early Middle School Students. VEX EDR is targeted to Middle and High School Students. VEX PRO is targeted to High School Students. Of these VEX competitions, El Segundo High School participates in VEX EDR.
 
 ### VEX EDR
 VEX EDR is mainly targeted to Middle School and High School Students. Robots in VEX EDR are composed of metal beams, each of which are connected together through the use structural support, which includes but is not limited to screws, bolts, nuts, nyloc nuts, gussets, and beams. The metal beams and parts, similar to VEX IQ ABS Bricks, are manufactured for the sole purpose of the competition. The gamut of usefulness of VEX EDR parts substantially surpasses those of VEX IQ Parts partly because VEX EDR parts can be harnessed more effectively by High Middle School Students (7-8) and High School Students rather than Elementary School Students and Low Middle School Students (6). Dynamic mechanical parts and sensors of VEX EDR are more realistic to industry than mechanisms of a similar function on VEX IQ; however, the continuity of VEX EDR parts compromises its real-world form. The photographs below shows the similar look and feel of the parts. The shades of red, green, grey, and light black are easily identifiable to the VEX EDR competition, distinctly different in shape and color to the VEX IQ and VEX Pro parts. El Segundo High School currently participates in the use of VEX EDR parts; however, El Segundo Middle School does not.
