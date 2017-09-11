@@ -1,9 +1,16 @@
-## What is FIRST & FRC?
+# The _FIRST_ Robotics Competition
+
+## What is _FIRST_?
 > _FIRST_ (For Inspiration and Recognition of Science & Technology) is an organization dedicated to inspiring young people to be science and technology leaders and innovators, by engaging them in exciting Mentor-based programs that build science, engineering, and technology skills, that inspire innovation, and that foster well-rounded life capabilities including self-confidence, communication, and leadership.
 >
 >-[_FIRST_ Vision & Mission](https://www.firstinspires.org/about/vision-and-mission)
 
-Under strict rules, limited resources, and an intense six-week time limit, teams of students are challenged to raise funds, design a team "brand," hone teamwork skills, and build and program industrial-size robots to play a difficult field game against like-minded competitors. It’s as close to real-world engineering as a student can get. Volunteer professional mentors lend their time and talents to guide each team. Each season ends with an exciting FIRST Championship.
+## What is FRC?
+>Combining the excitement of sport with the rigors of science and technology. We call FIRST Robotics Competition the ultimate Sport for the Mind. High-school student participants call it “the hardest fun you’ll ever have.”
+>
+>Under strict rules, limited resources, and an intense six-week time limit, teams of students are challenged to raise funds, design a team "brand," hone teamwork skills, and build and program industrial-size robots to play a difficult field game against like-minded competitors. It’s as close to real-world engineering as a student can get. Volunteer professional mentors lend their time and talents to guide each team. Each season ends with an exciting FIRST Championship.
+>
+>-[_FIRST_ Robotics Competition](https://www.firstinspires.org/robotics/frc)
 
 FRC is a robotics competition that is hosted by the organization FIRST. FIRST, or "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions, each of which is targeted to a different age group.
 
