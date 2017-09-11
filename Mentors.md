@@ -10,7 +10,7 @@ One of our biggest challenges is getting the students to stick to one plan and m
 3. **Would you like to donate to the club?**
 Donations made to ESHS may be tax deductible.  To find out additional information or to contribute, please contact one of the following individuals:
     * [Daniel Horvath](mailto:dhorvath@esusd.k12.ca.us), Robotics Engineering Instructor;
-    * Tomas Martinez, Club President;
+    * [Tomas Martinez](mailto:tomasfm9000@gmail.com), Club President;
     * Shrenil Sharma, Club Treasurer.
 4. **Can you cook or supply food?**  
 You can help the FRC team by hosting meals during build season and during competition.
