@@ -12,17 +12,14 @@
 >
 >-[_FIRST_ Robotics Competition](https://www.firstinspires.org/robotics/frc)
 
-FRC is a robotics competition that is hosted by the organization FIRST. FIRST, or "For Inspiration and Recognition of Science and Technology", hosts three other robotics competitions, each of which is targeted to a different age group.
+Learn more at [firstinspires.org](https://firstinspires.org)
 
-Read more at [firstinspires.org](https://firstinspires.org)
+## The Game
 
-Video: [What is FRC](https://youtu.be/GZXngCu99rs)
-
-[2017 Game Manual "Steamworks"](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
-
-[2016 Game Manual "Stronghold"](https://firstfrc.blob.core.windows.net/frc2016manuals/GameManual/FRC-2016-game-manual.pdf)
-
-[2015 Game Manual "Recycling Rush"](https://www.firstinspires.org/sites/default/files/uploads/resource_library/frc/game-and-season-info/archive/2015/GameManual20150407.pdf)
+Past game manuals:
+- [2017 "Steamworks"](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
+- [2016 "Stronghold"](https://firstfrc.blob.core.windows.net/frc2016manuals/GameManual/FRC-2016-game-manual.pdf)
+- [2015 "Recycling Rush"](https://www.firstinspires.org/sites/default/files/uploads/resource_library/frc/game-and-season-info/archive/2015/GameManual20150407.pdf)
 
 Among these annual competitions there are many similarities which can be noted for improved comprehension of the competition.
 * Each game is composed of two alliances, red and blue. Each alliance contains three groups of students; each group of students is usually from a separate school. The alliance of three teams must [coordinate their activities](https://www.youtube.com/watch?v=LmczU17yiGo) to increase the number of points obtained.
