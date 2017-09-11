@@ -1,4 +1,5 @@
-## Everything you need to know about being a Mentor for the ESHS P.O.T.A.T.O.E.S.
+# Become A Mentor Today!
+Make a difference for the future generation of working professionals by becoming an official mentor of the El Segundo High school robotics team. We welcome mentors of all ages and backgrounds to teach students what they know. 
 
 ### You don't need to have a STEM background to be a mentor!
 
