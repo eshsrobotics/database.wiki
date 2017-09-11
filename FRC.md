@@ -30,7 +30,8 @@ Past games:
 - [2015 Game Animation](https://www.youtube.com/watch?v=W6UYFKNGHJ8)
 - [2015 Game Manual "Recycle Rush"](https://www.firstinspires.org/sites/default/files/uploads/resource_library/frc/game-and-season-info/archive/2015/GameManual20150407.pdf)
 
-# Timeline
+## Timeline
+_[15 SCHOOL WEEKS](https://www.tickcounter.com/countdown/256805/frc-kickoff-date) UNTIL [KICKOFF](https://www.firstinspires.org/node/5716)_**
 
-
-**_[15 SCHOOL WEEKS](https://www.tickcounter.com/countdown/256805/frc-kickoff-date) UNTIL [KICKOFF](https://www.firstinspires.org/node/5716)_**
+## Opportunities
+- [Scholarships](https://www.firstinspires.org/scholarships)
