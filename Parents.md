@@ -1,4 +1,4 @@
-# Why should your student join the ESHS Robotics club?
+## Why should your student join the ESHS Robotics club?
 
 ### Experience
 Through the ESHS Robotics club your student will have many opportunities to learn and develop various real world skills in STEM(Science Technology Engineeering & Math) & non-stem career pathways. These opportunities range from learning how to network a computer system, designing a large 150 pound robot, or making miniature bots the size of a shoebox.
@@ -41,6 +41,5 @@ Parents must sign a sheet, documenting that he or she allows his or her child to
 
 ### Get in touch!
 - Email: eshspotatoes@gmail.com
-- Facebook: https://www.facebook.com/eshspotatoes/
-- Instagram: https://www.instagram.com/eshspotatoes/
+- Social Media: [Facebook](https://www.facebook.com/eshspotatoes/)| [Instagram](https://www.instagram.com/eshspotatoes/) | [Twitter]( https://twitter.com/eshspotatoes/)
 - Join us for STEM Night on Oct 28th!
