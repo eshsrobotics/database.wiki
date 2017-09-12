@@ -38,3 +38,9 @@ The El Segundo Robotics Club mandates that every student must contribute a 50 do
 
 ### Parent Signature Sheet
 Parents must sign a sheet, documenting that he or she allows his or her child to participate in the El Segundo Robotics Club. The signature form, along with the 50 dollar entrance fee are submitted together to the Robotics Club.
+
+### Get in touch!
+- Email: eshspotatoes@gmail.com
+- Facebook: https://www.facebook.com/eshspotatoes/
+- Instagram: https://www.instagram.com/eshspotatoes/
+- Join us for STEM Night on Oct 28th!
