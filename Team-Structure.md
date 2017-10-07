@@ -64,7 +64,16 @@ The FRC captain is responsible for the success of the FIRST Robotics Competition
 * Organizes and delegates small teams
 * Planning upcoming deadlines and responsible for keeping the members of the VRC competition on track and on task
 
-### Marketing Lead
+### CyberPatriots Captain
+The CyberPatriots captain is responsible for the management of the CyberPatriots competition. He or she must have a minimum GPA of a 3.0 and have been in the robotics club for a minimum of one year. The CyberPatriots Captain is responsible for the following:
+* Registering for the CyberPatriots Competition
+* Organizing and delegating small teams for competition
+* Reads all electronic mail related to the CyberPatriots competition and notifies teachers, coaches, and mentors of any news or important information related to the VRC competition
+* Distributes practice or training images among computers
+* Training members at the technique of computer cybersecurity and network management
+* The recruitment of team members
+
+### Marketing Captain
 The marketing and outreach lead is responsible for the fabrication of marketing tools and websites in addition to the collection of data received from websites and other media sources. Furthermore, the individual that holds the position must manage club advertisements, whether the advertisement is school-wide or distributed throughout the internet. He or she must have a minimum GPA of a 3.0 and have been in the Robotics Club for a minimum of one year. The marketing and outreach lead is responsible for the following:
 * The creation or repositioning of logos on t-shirts
 * Researches ideas to promote the development of promotional items which includes wristbands, buttons, flags, and other objects
@@ -73,6 +82,7 @@ The marketing and outreach lead is responsible for the fabrication of marketing 
 * Maintains the equalization of sub-groups within the robotics club such that club captains are prohibited from joining the  marketing team or any team that give their sector of the robotics club an unfair advantage
 * Coordination and setup of the El Segundo Middle School S.T.E.M recruitment program, which occurs during lunch of the months April or May
 * Helps in the coordination of S.T.E.A.M. night at the Richmond Street Elementary School and Center Street Elementary School
+* Delegation of tasks to the media leader, outreach leader, and the online marketing leader
 
 ### WebMaster and Media Manager
 The webmaster and media manager is responsible for the management of the website and media. He or she must have the ability to coordinate with mentors concerning the state of the web page, organize storage systems, and track achievements. He or she must have a minimum GPA of a 3.0 and have been in the Robotics Club for a minimum of one year. The media manager and webmaster is responsible for the following:
