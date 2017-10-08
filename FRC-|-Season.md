@@ -1,5 +1,7 @@
 # FRC Season
 
+The FRC Season Spans from the beginning of January all the way through May. The way the competition is designed there are 2 periods to the Season. Build Season (6 Weeks) & Competition Season
+
 ## Kickoff
 Saturday, January 6, 2018 | 10:00 am - 12:00 pm, Eastern Time
 
