@@ -4,6 +4,7 @@
  - [Eclipse](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3)
  - [Git](https://git-scm.com/downloads)
  - [FRC Eclipse Plugin/WPILib](http://first.wpi.edu/FRC/roborio/release/EclipsePluginsV2017.3.1.zip)
+ - [FRC Java Programming Guide](https://s3.amazonaws.com/screensteps_live/exported/Wpilib/2078/40826/FRC_Java_Programming.pdf?1506886780)
 
 ### Installation
  - First, the download install the [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), You must accept the license agreement to continue to download.
