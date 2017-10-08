@@ -35,7 +35,9 @@
 ## General
 ### FRC
 1) Register for the FRC Competition
-2) Purchase required VEX parts
+2) Register for FRC Kickoff
+3) Register all students in [STIMS](https://login.firstinspires.org/core/login?signin=e2a60803ee3352d8d447543f76db693a)
+4) Restock necessary inventory & parts
 ### VEX
 1) Register for the VEX competition
 2) Purshase required VEX parts (including VEX field kits)
