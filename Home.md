@@ -1,6 +1,6 @@
 ## Welcome to the E.S.H.S. P.O.T.A.T.O.E.S. community wiki!
 
-This is the place to go to for all documentation related to the El Segundo High School Robotics Team. The purpose of this wiki is to compile a knowledge base of relevant and useful information so that future members of the  ESHS P.O.T.A.T.O.E.S. (aka SPUDS) can benefit from the lessons learned by their predecessors. 
+This is the place to go to for all documentation related to the El Segundo High School Robotics Team. The purpose of this wiki is to compile a knowledge base of relevant and useful information so that future members of the  E.S.H.S. P.O.T.A.T.O.E.S. (aka SPUDS) can benefit from the lessons learned by their predecessors. 
 
 ### Wiki guidelines
 - Search the wiki before adding a new article to avoid creating duplicate content. 
