@@ -16,6 +16,15 @@ The ability to analyze programs is vital for any programer to learn and master. 
 ### Installation
 At the current time, students are not able to download RobotC to their home computers. This is because RobotC is a paid software that is bundled with VRC equipment that is bought by the team. Because of this, it is imperative that programmers can efficiently program their programs while using the school computers.
 
+### Configuration
+#### Initial Setup
+
+
+#### Important Settings
+
+
+
+
 ### Commands
 Programmers can use a number of commands to control their robot. Once these commands are known, programming the Robot is faster and more efficient.
 A few internet guides can be found using the following links:
