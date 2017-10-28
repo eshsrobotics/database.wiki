@@ -20,6 +20,17 @@ At the current time, students are not able to download RobotC to their home comp
 #### Initial Setup
 
 
+![Photograph of the start page](https://github.com/eshsrobotics/database/blob/master/VRC/RobotC/startup_page.png)
+Once RobotC opens up, you will be greeted with a similar screen shown above. Click on the 'New' button, located on the menu bar, to create a new file. Make sure to save the file.
+
+![Photograph of a new file](https://github.com/eshsrobotics/database/blob/master/VRC/RobotC/main_menu.png)
+Once a new file is created, you will be able to see the program code. Currently, there are seven lines of code.
+
+![Configuring your RobotC](https://github.com/eshsrobotics/database/blob/master/VRC/RobotC/menu_robot_platformtype_VEXRobotics.png)
+First, the RobotC must be configured so it deals with VEX EDR robots, rather than VEX IQ robots. To do this, click on 'Robot' on the main menu header. Then, click on 'Platform Type' and hover over 'VEX Robotics'. Be sure to select 'VEX 2.0 Cortex'. Once that is complete, then perform the same actions, but click on 'Natural Language PLTW'.
+
+####
+
 #### Important Settings
 
 
