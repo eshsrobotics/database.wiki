@@ -26,8 +26,17 @@
 These instructions require a Windows machine with Internet Explorer 11.
  1. Download the FRC driver station software.
  2. Install Microsoft Silverlight.
- 3. Download the CTRE Lifeboat Imager.  We will use this to install a web application on the RoboRIO.
+ 3. Download the [CTRE Lifeboat Imager](http://www.ctr-electronics.com/downloads/installers/CTRE%20Phoenix%20Framework%20v5.2.1.1.zip).  We will use this to install a web application on the RoboRIO (it will also install some additional firmware on the computer where it is run).
  4. Assign the ports using the [web interface](http://172.22.11.2).
+  - Connect the driver station to the RoboRIO via a USB-A cable.
+  - Go to the [web interface](http://172.22.11.2) using Internet Explorer.
+  - Verify that all the CANTalons on the electronics board are listed in the web interface.
+  - For each device, select the device from the left menu, enable the `Light Device LEDs` checkbox, then click Save.  You should see the corresponding CANTalon controller flashing its LEDs in rapid succession.    
+  - Verify that each device lights up and that the port assignment in the web interface corresponds to the label on the physical device which is lighting up.
+  - Open the folder `C:\Users\Public\Public Documents\PRS` and verify it has been created by the CTRE Phoenix installer.
+  - For each device in the web interface, check the firmware version listed. Check the firmware version in the `C:\Users\Public\Public Documents\PRS` folder, and continue to the next steps if the version numbers are different.
+  - Log in to the web interface; there is a login button in the top right. The username is `admin` and the password field should be left blank.
+  - For each device with an outdated firmware version, select its entry in the web interface. Select the Update Firmware button, and navigate to the `C:\Users\Public\Public Documents\PRS` folder in the file explorer. Select the firmware and select the update button to begin flashing the new firmware.
  5. Redeploy the code using the driver station.
 
 ### Version control
