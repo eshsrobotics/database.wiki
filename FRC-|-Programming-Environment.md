@@ -54,3 +54,7 @@ If the repository does not yet exist and we need to check code in, please create
 ### Deploying
 
 172.22.11.2
+
+### WASD Input Setup (In progress)
+
+* Download NetworkTables build appropriate for you system from the [WPI website](http://first.wpi.edu/FRC/roborio/maven/release/edu/wpi/first/wpilib/networktables/java/NetworkTables/3.1.7/)
