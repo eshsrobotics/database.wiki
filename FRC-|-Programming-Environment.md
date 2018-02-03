@@ -55,6 +55,12 @@ If the repository does not yet exist and we need to check code in, please create
 
 172.22.11.2
 
-### WASD Input Setup (In progress)
+### NetworkTables (WASD) Input Setup
 
-* Download NetworkTables build appropriate for you system from the [WPI website](http://first.wpi.edu/FRC/roborio/maven/release/edu/wpi/first/wpilib/networktables/java/NetworkTables/3.1.7/)
+* **Raspberry Pi Only** Follow [these instructions](https://stackoverflow.com/a/38363136) to install JavaFX
+* Run the `build_jar` script in the `networktables-input` folder of this repository
+  * Internet is required for it to download the NetworkTables library
+  * Dependencies
+    * Ant: It can be downloaded from [Apache's website](https://ant.apache.org/bindownload.cgi)
+    * cURL: It is installed in Raspbian and Git Bash for Windows by default but must be added when using Cygwin
+    * JDK 8
