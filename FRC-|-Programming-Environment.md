@@ -57,7 +57,7 @@ If the repository does not yet exist and we need to check code in, please create
 
 ### NetworkTables (WASD) Input Setup
 
-* **Raspberry Pi Only** Follow [these instructions](https://stackoverflow.com/a/38363136) to install JavaFX
+* **Raspberry Pi Only** Run the command `sudo apt-get install openjfx`
 * Run the `build_jar` script in the `networktables-input` folder of this repository
   * Internet is required for it to download the NetworkTables library
   * Dependencies
