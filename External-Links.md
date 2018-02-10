@@ -10,7 +10,7 @@
 - [Andy Mark](http://www.andymark.com/default.asp) - Official FRC parts supplier
 #### Cool FRC Links for the future
 - [Virtual roboRIO and field software](http://robotpy.readthedocs.io/en/stable/guide/simulator.html)
-- [helpful packeges](https://github.com/strongback/strongback-java.git)
+- [helpful packages](https://github.com/strongback/strongback-java.git)
 
 ### Marketing
 - [Branding Guideline](https://github.com/eshsrobotics/database/tree/master/branding) - Logo files & guidelines on how to properly use the P.O.T.A.T.O.E.S. brand.
