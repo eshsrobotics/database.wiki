@@ -2,8 +2,10 @@
 
 This wiki page describes how to set up two types of computer systems that are important for FRC:
 
-* *Programming environments.*  To develop robot programs that can be deployed to a RoboRIO, some software _must_ be installed, and other software is _recommended_.  This list occasionally changes, so we use this page to make sure everybody is up-to-date.
-* *Driver stations.*  A Driver Station is a special (unfortunately, Windows-only) laptop that can communicate to the RoboRIO at run-time during the autonomous and teleoperated phases of the competition.  Their setup is elaborite, but generally only needs to be done once at the beginning of build season.
+* **Programming environments.**  
+  To develop robot programs that can be deployed to a RoboRIO, some software _must_ be installed, and other software is _recommended_.  This list occasionally changes, so we use this page to make sure everybody is up-to-date.
+* **Driver stations.**
+  A Driver Station is a special (unfortunately, Windows-only) laptop that can communicate to the RoboRIO at run-time during the autonomous and teleoperated phases of the competition.  Their setup is elaborate, but generally only needs to be done once at the beginning of build season.
 
 ### Hardware/Software
 
