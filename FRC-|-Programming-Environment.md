@@ -1,5 +1,16 @@
+### What is this page for?
+
+This wiki page describes how to set up two types of computer systems that are important for FRC:
+
+* *Programming environments.*  To develop robot programs that can be deployed to a RoboRIO, some software _must_ be installed, and other software is _recommended_.  This list occasionally changes, so we use this page to make sure everybody is up-to-date.
+* *Driver stations.*  A Driver Station is a special (unfortunately, Windows-only) laptop that can communicate to the RoboRIO at run-time during the autonomous and teleoperated phases of the competition.  Their setup is elaborite, but generally only needs to be done once at the beginning of build season.
+
 ### Hardware/Software
- - Computer
+
+Regardless of the type of system you're setting up, you will need:
+
+ - A computer
+   - The computer doesn't need to be some beastly gaming PC with accelerated graphics.  The requirements are pretty modest, and we've been able to get away with developing on Raspberry Pi 3s with only 1 GiB of RAM.  (_More RAM is still better, mind you, if you can manage to get it._)
  - [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
  - [Eclipse](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3)
  - [Git](https://git-scm.com/downloads)
