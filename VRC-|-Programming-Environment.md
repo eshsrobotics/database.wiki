@@ -45,23 +45,4 @@ A few internet guides can be found using the following links:
 ##### Unofficial Helpful PDFs
 * http://seaquamrobotics.wikispaces.com/file/view/Programming+guide.pdf
 * http://engineering.nyu.edu/gk12/amps-cbri/pdf/RobotC%20FTC%20Books/ROBOTC_Training_Guide.pdf
-* http://www.education.rec.ri.cmu.edu/fire/media/cortex_startup.pdf
 * http://cdn.robotc.net/pdfs/vex/curriculum/Fundamentals%20-%20ROBOTC%20Programming.pdf
-
-### Version control and Git
-#### Overview
-Version control is not just limited to RobotC, but any project that involves tracking files that were modified multiple times in its lifetime. The El Segundo High School Robotics Club uses Git as a version control system. The website GitHub allows the club to use the Git version control system for free of charge, as long as all the files are public. Remember that GitHub is the website and Git is the version control system. (GitHub uses Git to version control files)
-#### Git Commands
-Git allows programmers to track and update different versions of the same file. Below are some common commands that programmers must learn how to use to be an efficient and effective programmer. This is by no means an exhaustive list, but an important list.
-##### "git clone"
-Fully clones a repository, or project from a particular website or database
-##### "git status"
-Determines the status of files in a repository and checks whether or not they are added to the repository or are updated
-##### "git add"
-Adds a file to a Git repository
-##### "git commit"
-Commits certain files by making the recently changed files ready for pushing to the database or website
-##### "git push"
-Causes the changes made to a program on the local computer to update on a database or website
-##### "git pull"
-Checks if there are any newer versions of a program on the database of website, and downloads said newer version of the program
