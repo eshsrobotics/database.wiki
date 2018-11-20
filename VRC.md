@@ -2,7 +2,7 @@
 
 VRC, also known as the VEX Robotics Competition, is an annual robotics competition targeted at students in schools across the world. In summary, teams build small robots designed to complete simple tasks, such as throwing balls or picking up cubes. Annually, robots go to the competition to test their ability to complete certain tasks.
 
-Official information for the 2017-2018 "In the Zone" VRC competition can be found [here](https://www.vexrobotics.com/vexedr/competition/vrc-current-game)
+Official information for the current VRC competition can be found [here](https://www.vexrobotics.com/vexedr/competition/vrc-current-game)
 
 ## What is VRC?
 VRC, also known as the VEX Robotics Competition, is an international company that facilitates VEX robotics competitions. There are three types of VEX Robotics Competitions, each of which are annual and targeted to a different age group. VEX IQ is targeted to Elementary and early Middle School Students. VEX EDR is targeted to Middle and High School Students. VEX PRO is targeted to High School Students. Of these VEX competitions, El Segundo High School participates in VEX EDR.
