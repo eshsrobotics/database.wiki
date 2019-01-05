@@ -20,7 +20,7 @@ Regardless of the type of system you're setting up, you will need:
  - [FRC Java Programming Guide](https://s3.amazonaws.com/screensteps_live/exported/Wpilib/2078/40826/FRC_Java_Programming.pdf?1506886780)
 
 ### Installation
-#### Universal instructions
+#### Universal instructions (2018 and earlier)
  1. First, the download install the [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), You must accept the license agreement to continue to download.
  2. Then download & install [Git](https://git-scm.com/downloads).
  3. If your device will be running any code in C++, click [here](http://first.wpi.edu/FRC/roborio/toolchains/) and select the most recent version of the C++ Toolchains for your device.
@@ -35,6 +35,11 @@ Regardless of the type of system you're setting up, you will need:
     - Download [CTRE library for Non-Windows](http://www.ctr-electronics.com//downloads/lib/CTRE_Phoenix_FRCLibs_NON-WINDOWS_v5.1.3.1.zip) or Download [CTRE library for Windows](http://www.ctr-electronics.com/downloads/installers/CTRE%20Phoenix%20Framework%20v5.1.3.1.zip)
     - If you downloaded the Non-windows version follow the steps in the Readme file. If you downloaded the Windows version then run the .exe file and you will be set.
     - When it is done you can create a new file in Eclipse and test to see if CTRE library is there by typing in "CTRE." and hit control space.
+#### Universal instructions (2019)
+1. Install [Chocolatey][(https://chocolatey.org), a package manager for Windows.
+2. To install the Java 8 SE development kit:
+
+        choco install jdk8.portable
 #### Additional Driver Station Instructions
 These instructions require a Windows machine with Internet Explorer 11.
  1. Download the FRC driver station software.
