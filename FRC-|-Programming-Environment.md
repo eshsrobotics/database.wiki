@@ -40,6 +40,7 @@ Regardless of the type of system you're setting up, you will need:
 2. To install the Java 8 SE development kit:
 
         choco install jdk8.portable
+3. You may need to place `C:\tools\jdk_8u192\bin` in the `$PATH` yourself.
 #### Additional Driver Station Instructions
 These instructions require a Windows machine with Internet Explorer 11.
  1. Download the FRC driver station software.
