@@ -1,3 +1,15 @@
+# Hardware components
+## RoboRIO
+
+The NI RoboRIO is the "brain" of every FRC robot.  Our team ordinarily programs them in Java, though Python and C++ are also possible.
+
+## USB cameras
+It is possible use off-the-shelf USB webcams to provide a live video feeds to the Driver Station.  At the top of the RoboRIO are two USB-A host ports.  When a webcam is plugged into these ports, it _should_ be visible using the web interface.
+
+### References
+1. https://www.reddit.com/r/FRC/comments/5vflu5/usb_camera_not_showing_up_in_the_driver_station/
+1. https://forums.usfirst.org/forum/general-discussions/first-programs/first-robotics-competition/competition-discussion/programming-aa/labview-ae/15943-usb-camera-is-not-working-on-the-new-2017-firmware
+
 # Software approval process
 
 Any software which the ESHS Robotics Club runs on systems _other_ than the three primary laptops must be approved by the El Segundo High School's IT department.  The team periodically produces and updates a list of the software it needs so that the IT department is aware of what we install and run.
