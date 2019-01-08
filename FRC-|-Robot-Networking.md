@@ -25,9 +25,14 @@ The [RoboRIO WebDashboard](https://wpilib.screenstepslive.com/s/currentCS/m/cs_h
 As of 2019:
 * CAN configuration is no longer supported
 * Silverlight, and therefore IE, is no longer required, _thank goodness_
-### Radio Configuration
+## Driver Station
+Addresses
 
-### Co-processor setup
+| Address type | Address | Notes |
+| --- | --- | --- |
+| DHCP | `10.TE.AM.?` | Only works when the Driver Station is part of the robot's network (wireless or Ethernet) |
+
+## Co-processor setup
 
 ## References
 1. https://www.reddit.com/r/FRC/comments/5vflu5/usb_camera_not_showing_up_in_the_driver_station/
