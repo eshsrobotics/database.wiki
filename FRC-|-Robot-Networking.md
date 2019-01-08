@@ -12,12 +12,13 @@ Addresses:
 
 ## RoboRIO
 Addresses:
+
 | Address type | Address | Notes |
 | --- | --- | --- |
 | mDNS | `roborio-TEAM-frc.local` | Requires Avahi, Bonjour, or some other ZeroConf implementation |
 | USB | `172.22.11.2` | Only works when the RoboRIO is plugged into a PC via the USB device port (USB-A-to-USB-B cable) |
 | DHCP | `10.17.59.?` | Only works when the RoboRIO is plugged into the Robot Radio via an Ethernet cable |
-| | `169.254.x.x` | Used if a DHCP connection cannot be established and no other method works |
+|  | `169.254.x.x` | Used if a DHCP connection cannot be established and no other method works |
 ### RoboRio Setup
 
 
