@@ -20,6 +20,12 @@ Regardless of the type of system you're setting up, you will need:
  - [FRC Java Programming Guide](https://s3.amazonaws.com/screensteps_live/exported/Wpilib/2078/40826/FRC_Java_Programming.pdf?1506886780)
 
 ### Installation
+#### Universal instructions (2019)
+1. Install [Chocolatey][(https://chocolatey.org), a package manager for Windows.
+2. To install the Java 8 SE development kit:
+
+        choco install jdk8.portable
+3. You may need to place `C:\tools\jdk_8u192\bin` in the `$PATH` yourself.
 #### Universal instructions (2018 and earlier)
  1. First, the download install the [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), You must accept the license agreement to continue to download.
  2. Then download & install [Git](https://git-scm.com/downloads).
