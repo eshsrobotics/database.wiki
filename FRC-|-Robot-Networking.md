@@ -17,7 +17,7 @@ Addresses:
 | --- | --- | --- |
 | mDNS | `roborio-TEAM-frc.local` | Requires Avahi, Bonjour, or some other ZeroConf implementation |
 | USB | `172.22.11.2` | Only works when the RoboRIO is plugged into a PC via the USB device port (USB-A-to-USB-B cable) |
-| DHCP | `10.TE.AM.?` | Only works when the RoboRIO is plugged into the Robot Radio via an Ethernet cable |
+| DHCP | `10.TE.AM.x` | Only works when the RoboRIO is connected to the Robot Radio via an Ethernet cable; 20 <= x <= 199 |
 |  | `169.254.?.?` | Used if a DHCP connection cannot be established and no other method works |
 
 More reading: https://wpilib.screenstepslive.com/s/4485/m/13503/l/242608-roborio-networking
@@ -33,7 +33,7 @@ Addresses
 
 | Address type | Address | Notes |
 | --- | --- | --- |
-| DHCP | `10.TE.AM.?` | Only works when the Driver Station is part of the robot's network (wireless or Ethernet) |
+| DHCP | `10.TE.AM.x` | Only works when the robot radio is serving as the DHCP server for the driver station (via wireless or Ethernet connection); 20 <= x <= 199 |
 
 ## Co-processor setup
 
