@@ -19,6 +19,9 @@ Addresses:
 | USB | `172.22.11.2` | Only works when the RoboRIO is plugged into a PC via the USB device port (USB-A-to-USB-B cable) |
 | DHCP | `10.TE.AM.?` | Only works when the RoboRIO is plugged into the Robot Radio via an Ethernet cable |
 |  | `169.254.?.?` | Used if a DHCP connection cannot be established and no other method works |
+
+More reading: https://wpilib.screenstepslive.com/s/4485/m/13503/l/242608-roborio-networking
+
 ### RoboRio Setup
 The [RoboRIO WebDashboard](https://wpilib.screenstepslive.com/s/currentCS/m/cs_hardware/l/262266-roborio-webdashboard) can be accessed by taking one of the addresses above and plugging it into a web browser connected to the robot network.
 
@@ -34,5 +37,5 @@ Addresses
 
 ## Co-processor setup
 
-## References
+## References 
 1. https://www.reddit.com/r/FRC/comments/5vflu5/usb_camera_not_showing_up_in_the_driver_station/
