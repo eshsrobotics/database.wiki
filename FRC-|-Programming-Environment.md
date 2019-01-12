@@ -79,7 +79,7 @@ If the repository does not yet exist and we need to check code in, please create
 ### Deploying
 
 172.22.11.2
-
+ 
 ### NetworkTables (WASD) Input Setup
 
 * **Raspberry Pi Only** Run the command `sudo apt-get install openjfx`
@@ -89,3 +89,6 @@ If the repository does not yet exist and we need to check code in, please create
     * Ant: It can be downloaded from [Apache's website](https://ant.apache.org/bindownload.cgi)
     * cURL: It is installed in Raspbian and Git Bash for Windows by default but must be added when using Cygwin
     * JDK 8
+
+Support for Multiple Cameras.
+Following the guide from FRC 2019 Control System (https://github.com/eshsrobotics/2019bot.git), code can be added through a Camera class, with a method to add another CameraServer using a usb camera. However, be aware that there are only 2 USB ports, so running more is redundant. 
