@@ -9,10 +9,8 @@ For many of our students, FRC represents their first formal engineering experien
 2. **Are you organized?**  
 One of our biggest challenges is getting the students to stick to one plan and make incremental progress &mdash; in other words, **project management**.  Students can benefit from seeing how a goal-oriented mentor allocates resources, how they organize and prioritize work, and how they deal with FRC's tight build season deadlines.
 3. **Would you like to donate to the club?**
-Donations made to ESHS may be tax deductible.  To find out additional information or to contribute, please contact one of the following individuals:
-    * Daniel Horvath ([dhorvath@esusd.k12.ca.us](mailto:dhorvath@esusd.k12.ca.us)), robotics engineering instructor;
-    * Tomas Martinez ([tomasfm9000@gmail.com](mailto:tomasfm9000@gmail.com)), club president;
-    * Shrenil Sharma, club treasurer.
+Donations made to ESHS may be tax deductible.  To find out additional information or to contribute, please contact the following individual:
+    * Daniel Horvath ([dhorvath@esusd.k12.ca.us](mailto:dhorvath@esusd.k12.ca.us)), robotics engineering instructor
 4. **Can you cook or supply food?**  
 You can help the FRC team by hosting meals during build season and during competition.
 5. **Can you drive?**  
