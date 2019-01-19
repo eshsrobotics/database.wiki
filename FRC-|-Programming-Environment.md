@@ -92,3 +92,6 @@ If the repository does not yet exist and we need to check code in, please create
 
 Support for Multiple Cameras.
 Following the guide from FRC 2019 Control System (https://github.com/eshsrobotics/2019bot.git), code can be added through a Camera class, with a method to add another CameraServer using a usb camera. However, be aware that there are only 2 USB ports, so running more is redundant. 
+
+## Tips for working with Visual Studio Code
+1. To use Visual Studio Code as the editor for Git commit messages, you should set the `GIT_EDITOR` environment variable to `"C:\Users\Public\frc2019\vscode\Code.exe" --wait` (or wherever the VSCode binary is located.)  The quotes are mandatory, and the `--wait` argument should occur after the quotes.
