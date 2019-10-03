@@ -5,10 +5,12 @@ There are good reasons why our team tend to use the club's purchased laptops and
 
    Only the ESHS IT department has the authority to install those sorts of applications, and because they are always busy turn-around times can be slow.
 2. The desktops are locked down.  For instance, on most lab machines, right-clicking in Windows Explorer is disabled.
-However, on the other hand:
-1. The lab machines are standard Windows 10 installations,
+But on the other hand:
+1. The lab machines are standard Windows 10 installations, complete with PowerShell, Google Chrome, and ROBOT C.
+2. Apart from the restrictions, using the machines is straightforward.
 
 This leads us to a few guiding principles:
+
 1. All applications we install on the lab machines must be either:
    * *Installable* within the current user's directory hierarchy (=%HOME%=); or
    * *Portable* (the application is self-contained within a single folder, and can be run in-place.)
