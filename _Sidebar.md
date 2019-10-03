@@ -4,6 +4,7 @@
 ### [Branding Guidelines](https://github.com/eshsrobotics/database/wiki/Branding-Guideline)
 ### [External Links](https://github.com/eshsrobotics/database/wiki/External-Links)
 ### [Hardware and Software](https://github.com/eshsrobotics/database/wiki/Hardware-and-Software)
+#### [Programming on the lab machines](https://github.com/eshsrobotics/database/wiki/Programming-on-the-lab-machines)
 ### [Members](https://github.com/eshsrobotics/database/wiki/Members)
 ### [Mentors](https://github.com/eshsrobotics/database/wiki/Mentors)
 ### [Parents](https://github.com/eshsrobotics/database/wiki/Parents)
