@@ -22,3 +22,20 @@ This leads us to a few guiding principles:
 *** Notepad++ [portable]
     - Purpose :: A programming text editor with decent functionality for beginning coders.
     - How to install :: 
+      1) Download the [[https://portableapps.com/apps/development/notepadpp_portable][Notepad++ portable installer]] from PortableApps.com.
+         * If you don't choose a download location, in will download into your Downloads folder (=%USERPROFILE%\Downloads=).
+      2) Run the installer.
+         * If you have trouble double-clicking on the installer to activate it due to Explorer restrictions, open PowerShell, navigate to the download directory, and run the installer directly.
+           #+BEGIN_SRC powershell
+             PS C:\WINDOWS\system32> pushd $env:USERPROFILE\Downloads
+             PS C:\Users\FRC1\Downloads> dir
+
+                 Directory: C:\Users\FRC1\Downloads
+
+             Mode                LastWriteTime         Length Name
+             ----                -------------         ------ ----
+             -a----        10/2/2019   8:06 PM        3825792 NotepadPlusPlusPortable_7.7.1.paf.exe
+
+             PS C:\Users\FRC1\Downloads> .\NotepadPlusPlusPortable_7.7.1.paf.exe
+           #+END_SRC
+        3) Run Notepad++ for the first time, and then *pin its icon to the taskbar* so that you don't lose track of it.
