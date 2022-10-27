@@ -27,6 +27,10 @@ Programming effectively on all operating systems will require the following soft
 
     The only language that computers understand is _assembled_ machine code -- low-level binary opcodes, 1s and 0s.  That is why programming languages exist: **source code is for humans.**  We write the source code in a source code editor, and either an _interpreter_ reads that code directly and then runs it or a _compiler_ converts it to machine code first.  Either way, code isn't code until something on your computer reads it.
 
+1. _Productivity tools._
+
+    There's no reason that you should be subjected to ads while you browse the web, so if your browser cannot block them, install one that does.  There are also system monitors, SSH clients, and even _userlands_ that we've come to appreciate over the years, so where applicable, we will list those as well.
+
 h3. Setup for Microsoft Windows
 
 h3. Setup for MacOS
