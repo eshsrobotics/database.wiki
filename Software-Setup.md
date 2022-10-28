@@ -33,6 +33,35 @@ Programming effectively on all operating systems will require the following soft
 
 h3. Setup for Microsoft Windows
 
+_Pros and cons:_
+> 🟢 Widely supported for high-school robotics.
+> * Lots of robotics software is written for Windows, sometimes exclusively.
+>
+> 🟡 Very little tooling.
+> * Programmers on Windows have to install a lot of stuff before they can become productive.
+>
+> 🔴 Uche hates Windows.
+> * _(No text)_
+
 h3. Setup for MacOS
 
+_Pros and cons:_
+> 🟢 Good userland.
+> * MacOS is really a [Unix variant](https://en.wikipedia.org/wiki/Darwin_(operating_system)) underneath the hood, so many productivity tools are built-in.
+>
+> 🟡 Lacks package management.
+> * MacOS would prefer that you use their App Store instead.  (We don't use it at all.)
+>
+> 🔴 Gets in your way.
+> * Occasionally, MacOS's design decisions can be infuriating and the reasoning behind them inscrutable, such as the lack of correct behavior for the `Home` and `End` keys, or confusing maximizing and fullscreen windows.  Working around these flaws takes time.
+
 h3. Setup for Ubuntu Linux
+
+_Pros and cons:_
+> 🟢 Good userland.
+>
+> 🟢 Very easy to program.
+> * All Linux distros include good terminals and shells, and ship with package managers that link to vast, curated repositories of pre-packaged software.  Setting up Linux for programming takes only a few minutes.
+>
+> 🔴 Not popular for high school robotics.
+> * High-school robotics competitions almost always assume that students are running Windows or MacOS, even when the robot brains almost unfailingly run some flavor of Linux themselves.
